@@ -1,5 +1,9 @@
 # Research library: large PDF/book collection, not versioned
-quant/
+# (never ignore directories, so index.md/README.md catalogs stay trackable)
+quant/**
+!*/
+!quant/**/index.md
+!quant/**/README.md
 
 # Windows folder metadata
 desktop.ini
