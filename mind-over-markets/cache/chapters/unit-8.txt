@@ -1,0 +1,1075 @@
+3GC07 05/14/2013 10:1:15 Page 297
+CHAPTER 7
+Experience
+O
+ne of the most astute Amazon.com reviews for this book was not
+intended as a compliment —the reviewer said Mind Over Markets was
+“too complicated. ” Those two words capture the reason why most traders
+fail, as well as the reason why the book in your hands is still relevant,
+challenging, and insightful after two decades: It was written for serious
+traders, and it doesn ’t purport to be a total solution.
+Mind Over Markets is a practical handbook for developing an understanding
+of market behavior that will help you trade with the odds in your favor. And
+in the 22 years since it was published (and translated into Chinese and
+French) the authors have continued on their journeys, delving deeper into
+practical experience. And so it is experience that this ﬁnal, fresh chapter is all
+about; we’ll bring the book learning in the preceding chapters into the light
+of real experience, where real money is won and lost in the market’s endless
+heaving to and fro. The examples we ’ll employ are simply meant to provide
+context for the content—the synthesis of the ﬁve stages of learning can only
+happen in practice.
+& Set Aside Your Expectations
+Traders, being human, want markets to be orderly and easily understand-
+able. But if you start with that expectation then you ’re off on the wrong
+foot. We’re all prone to seeking only what we ’re looking for, which keeps
+us from being present for what is actually happening.
+297
+
+3GC07 05/14/2013 10:1:15 Page 298
+Being free from all distractions, he can undertake his practice
+wholeheartedly. Practice combined with non-attachment helps him
+to continue his search until he reaches the goal.
+—Swami Rama
+To be successful, you must set aside your desires and expectations.
+You’ve got to get inside the head of the people you ’re competing against.
+How gruesome does it feel to get caught short? How would that feeling
+manifest itself in a herd of day traders? So much of trading today is about
+momentum, which can offer invaluable insight when considered in the
+proper context.
+After you understand how markets operate —not as orderly and
+scientiﬁca sy o u ’dl i k e—then you ’ve got to ﬁgure out how your own
+head operates. You can have all the m a r k e tk n o w l e d g ei nt h ew o r l d ,b u t
+if you don ’t understand the ways in which rationalization can be
+a powerful gravitational force, then market knowledge might not
+help you.
+Trading is a game. And if you can ﬁgure out what’s going on in your head,
+and in the heads of your competitors, you ’re more likely to win.
+& Mind Over Markets in Pro ﬁle
+In 2007, 15 years following the publication of our original work, we
+published Markets in Pro ﬁle: Proﬁting from the Auction Process , which examines
+the market ’s continuous two-way auction process by taking a profoundly
+different approach toward sorting and understanding the differences in
+behavior between the various timeframes:
+& Day
+& Short-term
+& Intermediate-term
+& Long-term
+Seemingly knowledgeable experts r outinely maintain that there is a
+buyer for every seller, and a seller for every buyer. This simple utterance
+sets up a mental block that impedes a real understanding of the auction
+process; actionable reality begins with understanding the relationships and
+behavioral expectations among the timeframes. While it is true that there is
+298
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:16 Page 299
+a buyer for every seller, the buyers and sellers are not evenly matched —
+they are operating in different timeframes, which means their actions
+have different weight.
+It is imbalance between the timeframes that drives the auction process .
+The longest timeframe, for example, most commonly transacts with the
+day, or short-term timeframes, that are considered to be “weaker hands” and
+less committed to holding inventory. When this occurs, the inventory for
+the shorter timeframes often gets out of balance, which leads to short-
+covering rallies or long-liquidation breaks. This is the ebb and ﬂow of the
+market’s tides.
+Markets in Pro ﬁle offers a deeper dive into the behavior of each of the
+separate timeframes. The book revolves around a central idea: Information
+has no impact until individuals act on that information . There are as many
+responses to any given piece of information as there are humans who receive
+it; we all ﬁnd ourselves somewhere on the long continuum between leader
+and follower, in every endeavor.
+To illustrate the importance of this concept, consider what would
+happen if you were to simultaneously share a perfect investment idea with
+ﬁve different people. One of those ﬁve might act immediately, without
+requiring further evidence, while each of the remaining four would act in
+successively later time periods, waiting to see proof that the idea was, in
+fact, generating proﬁ ts. The Diffusion Model, made popular by Malcolm
+Gladwell in The Tipping Point: How Little T hings Can Make a Big Difference
+(Boston: Little, Brown, 2000), would l abel each of these individuals, in
+succession, as:
+& Innovators
+& Early adopters
+& Early majority
+& Late majority
+& Laggards
+These ﬁve archetypes can help us better understand the way various
+timeframes’ interactions in ﬂuence the market ’s auction process. Once the
+laggards have transacted, for example, the market is generally prepared to
+begin to auction in the opposite direction. If a market has been rising, the top
+of the rally may be drawing in new laggard longs, as well as laggard shorts
+that are ﬁnally covering.
+299EXPERIENCE
+
+3GC07 05/14/2013 10:1:16 Page 300
+& Market-Understanding and
+Self-Understanding
+Many successful traders we ’ve worked with over the years have expressed
+a common opinion: Once they ’ve gained market understanding, at least
+75 percent of their results are based upon self-understanding. But attemp-
+ting to advance your self-understanding is dif ﬁcult, in this context, until
+y o uh a v eas o l i dg r a s po fm a r k e tf u n d a m e n t a l s ;i fy o u’re not looking at the
+correct information to begin with, then market understanding may never
+arrive. Our goal has been to provide y ou with a realistic framework for
+understanding how markets function . The essential component of that
+framework is the continuous two-way auction process, captured and
+recorded with the Market Pro ﬁle.
+Perfect Practice Makes Perfect
+Reading M a r k e t si nP r oﬁle,t h ef o l l o w - u pt oMind Over Markets , is the next
+s t e po nt h ep a t ht ob e c o m i n ga ne x p e r tt r a d e r .I ni t ,y o uw i l ll e a r nt o
+formulate a contextual understanding of the market; real learning always
+begins with appreciating the importa nce of context. At the highest level of
+skill acquisition, time spent studying, interpreting, and trading the market
+is the most important factor that separates the winners and losers —like in
+a n ye n d e a v o r .B u tn o t et h a tt h ee fﬁcacy of the practice is entirely
+dependent on the practice being correct. You can practice a bad golf
+swing all day, but that dimpled white ball will never obey until you
+practice a correct swing. All day.
+The more advanced your trading, the more nuanced your education becomes .
+Blinded by Price
+You will recall that price is simply a mechanism for advertising opportunity,
+with time regulating all opportunities, and volume serving to validate the
+success or failure of the advertised opportunities. Most traders (as well as
+most academics) begin by incorrectly responding to the single dimension of
+price. What is far more important is what lies behind the response to that
+price. You must continuously ask yourself the right questions. For example:
+& Which timeframe(s) responded to price?
+& How strong was the response, as represented by volume?
+300
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:16 Page 301
+& Were the responders innovators, early adopters, early or late majority,
+or laggards?
+& Were the innovators responding opportunistically to the actions of the
+late majority and laggards?
+In The Invisible Gorilla by Christopher Chabris and Daniel Simons, the
+audience is invited to view a ﬁlm that features two teams passing
+basketballs back and forth in a compl icated pattern. One team is dressed
+in white shirts, while the other is wearing black. The audience is asked to
+count the passes made by the white-shirted team, while ignoring the black-
+shirted team. Here’s the amazing part: Half-way through the ﬁlm, a woman
+wearing a gorilla costume appears, ambles onto the court, thumps her
+chest, then walks off the court. The gorilla is in view for nine full seconds,
+but approximately half of all viewers didn ’t even notice the gorilla. And
+not only did half the audience miss the gorilla, but they couldn ’t believe a
+gorilla was really there!
+Traders who are focused solely on price miss most of the salient
+information embedded within the market ’st w o - w a ya u c t i o n s .T h e s e
+same traders often wonder, after the market has closed, how they could
+have missed some of the market ’s most obvious opportunities. Many
+resolve to step back and take a more comprehensive view of the
+market, focusing on those elements that are far more important than
+price. The dif ﬁculty is that leaning on price has become such an
+automatic response that it is dif ﬁcult to broaden your focus and execute
+new resolve.
+But there’s a course of action that will help you overcome that automatic,
+knee-jerk response to price —preparation.
+Be Prepared
+How do you prepare to overcome the inexorable forces of will, memory,
+and desire? You start by developing a tactical plan —a game plan that lays
+out tactical choices, based on potential outcomes. The execution of a
+tactical plan of course requires th a ty o ur e m a i nv e r ym u c ha w a r eo ft h e
+current price action, but the goal is to be prepared to make a tactical choice,
+avoiding price blindness.
+My personal preparation begins by getting as far away from daily
+price as possible —I begin by reviewing a monthly bar chart, like the one
+in Figure 7.1.
+301EXPERIENCE
+
+3GC07 05/14/2013 10:1:16 Page 302
+Perspective
+The monthly bar shows that the S&P indices are just below the multiyear high
+set in September 2012. Additionally, an excess low was established in
+November. The two most important concepts we deal with are excess and
+balance. Excess marks the end of one auction and the beginning of a new
+auction. When a market comes out of balance, it also represents the beginning
+of a new auction. Notice that the excess on the September high is far less than
+the excess on the November low. The long-term trend remains up.
+Next, I review the weekly bar. If change is to occur, it will manifest itself
+through the weekly bar prior to becoming evident through the monthly bar.
+Then I review the daily bar. Similarly, the daily bar will indicate change prior
+to the weekly bar. Bar charts are employed to speed-read the market.
+Finally, I review the Pro ﬁles for greater detail.
+Let’s take a closer look at Figure 7.2.
+The weekly bar shows an excess low followed by four weeks of one-
+timeframing higher (one-timeframing higher occurs when the low of the
+next week does not exceed [take out] the low of the preceding week).
+The latest weekly settlement is close to the low for the week. Close your
+eyes and imagine what the weekly bar will look like if, during the early part
+of the next week, the prior week ’s low is taken out. The market will have
+stopped one-timeframing higher, and an excess high will be con ﬁrmed. The
+cessation of a one-timeframing mode represents change, and trading is all
+about understanding and anticipating change.
+FIGURE 7.1 S&P Indices Monthly Bar Taken December 2012
+302
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:16 Page 303
+Now imagine what the weekly bar might look like if the one-timeframing
+mode remains in place (Figure 7.3). If you haven ’t imagined the two
+scenarios described above, early price movement during the following week
+will be more dif ﬁcult to keep in perspective. Additionally, focusing on the
+importance of weekly one-timeframing will reduce the odds of price
+blindness.
+The daily bar shows an excess high, similar to the excess high shown on
+the weekly bar. Next, focus on the downward one-timeframing mode.
+FIGURE 7.3 S&P Daily Bar
+FIGURE 7.2 S&P Weekly Bar
+303EXPERIENCE
+
+3GC07 05/14/2013 10:1:16 Page 304
+This contrasts with the upward one-timeframing mode shown under the
+weekly bar —change is very likely to occur early in the week.
+Trading is about dealing with change. People generally don ’t like change, but
+change is at the heart of opportunity, in any endeavor .
+The upward one-timeframing mode shown on the weekly bar versus the
+downward one-timeframing mode displayed on the daily bar presents an
+ambiguous picture. And as much as people tend to dislike change, they abhor
+ambiguity. But again, real trading opportunities develop from ambiguous
+situations (if the situation weren ’t ambiguous, everyone would be sharing
+the same position).
+The daily Proﬁ le from December 14, 2012, depicts an almost perfectly
+balanced day; the Point Of Control (POC) is just a single tick above the
+center of the range (Figure 7.4). Think of the POC as the fairest price at
+which business is being conducted in the day timeframe. This conceptual
+approach makes it easier to understand what is actually occurring in the
+market. In this case, the question is this: Are traders selling S&P futures at
+prices below the fairest price and becoming short-in-the-hole? Or are they
+buying futures above the fairest price?
+As I ﬁnish my analysis for the following week, my expectation is for a
+balanced Monday opening. Any meaningful change to the weekly bar will
+occur outside of Friday ’s daily balanced range. Re ﬂect back on the weekly
+bar, which settled at a level where the market could continue to one-
+timeframe higher —this would represent the status quo —or cease one-
+timeframing higher, which would represent change.
+FIGURE 7.4 S&P Daily Pro ﬁle
+304
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:16 Page 305
+There are three likely scenarios when trading a balanced market:
+1. Remain within balance.
+2. Look above or below the balance and fail to show continuation —we
+refer to this as a breakout failure. When the breakout fails in one direction,
+it is common to see the market trade toward the opposite extreme of the
+identiﬁed balanced range.
+3. Look above or below the balance and accelerate, which completes the
+breakout. These are what we refer to as go with opportunities.
+Your mental ﬂexibility will be exponentially increased if you are always
+prepared for at least these three possible scenarios. The action may be the result
+of an unexpected short-covering rally or long-liquidation break, an exogenous
+event, out-of-range earnings, an ec onomic announcement, or larger time-
+frames entering the market. If you have already considered different scenarios,
+y o uw i l lb eb e t t e rp r e p a r e dt oq u i c k l ya d a p tt oa n yd i r e c t i o n a la u c t i o n .
+Overnight Inventory
+The ﬁnal preparatory step, which is completed just prior to the pit session
+opening, is to evaluate overnight trading and inventory. This is why we split
+out our Proﬁles between pit session and overnight trade. You will only gain
+conﬁdence in employing this analysis through your own observation;
+misunderstanding overnight inventory or disregarding it is another example
+of price blindness.
+Determining if overnight inventory is long or short is simply mechanical.
+We measure overnight inventory from the prior pit session close or settle,
+and if the majority of overnight trade is above this level, we consider
+overnight inventory to be long. Similarly, if the majority of overnight trade
+occurs below the prior pit session settle, we deem overnight inventory as
+short. If overnight trade occurs about equally on both sides of the prior pit
+session settle, then we determine that overnight inventory is neutral.
+The following example —selected to explain the concept —is not all
+that unusual.
+The volume that occurs overnight is often no more than 25 percent of the
+volume experienced during the pit session hours. Generally, overnight trade
+involves shorter timeframe, weaker-hands traders. If inventory gets too long or
+too short, the odds are good that there will be an inventory adjustment shortly
+after the pit session opening. On occasion, the inventory adjustment can occur
+later in the session, depending on the conﬁdence level in the current pit session.
+305EXPERIENCE
+
+3GC07 05/14/2013 10:1:16 Page 306
+The opening on December 3, 2012, occurs near the high of the overnight
+trade, and begins to sell off immediately; long-overnight inventory is
+immediately liquidated to bring the market into balance. Understanding
+the behavior of shorter timeframe traders and their tendency to fall prey to
+price blindness is pivotal in appreciating the in ﬂuence of overnight trade.
+Clearly it isn’t as simple as conveyed in this example. However, your ﬁnal
+morning analysis should assess overnight inventory, and alert you to the
+potential adjustment of that inventory (Figure 7.5).
+FIGURE 7.5 Overnight Inventory Example
+306
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:17 Page 307
+If overnight inventory is long, for example, and the market doesn ’t
+adjust, that is an indication of a strong market —at least in the short term.
+Quite often you ’ll see an early adjustment when there is a signi ﬁcant
+degree of long or short overnight inventory. Not being aware of a potential
+adjustment, or seeing the adjustment as more than it actually is, can mislead
+you for the entire session. This is a dif ﬁcult concept for inexperienced
+traders to grasp. The best way to begin to internalize overnight trading is to
+monitor each day, always forming your own opinion —as we ’ve said a
+hundred times, self-con ﬁdence and market-understanding can only be
+gained through your own experience. The concepts addressed here are
+meant to provide contextual awareness, which is the ultimate starting point
+for self-development.
+Traders who don’ t prepare, or don ’t know how to prepare, are
+generally at a serious disadvantage . Being prepared includes writing
+down at least three possible market scenarios: What will I do if the
+auction moves up, down, or remains in balance? How will I assess the
+conviction of those moves?
+Gaps Can Be Gold
+Leading up to November 23, 2012, the ﬁnancial news stations interviewed
+a number of traders and analysts who were bullish on gold based on
+price—price had been rising. Let’ s look at the daily bar in Figure 7.6.
+FIGURE 7.6 Gold Daily Bar Taken December 14, 2012
+307EXPERIENCE
+
+3GC07 05/14/2013 10:1:17 Page 308
+Earlier we stated that the two most important concepts we deal with are
+excess and balance. Please note that a gap is a form of excess —view a gap as
+a series of invisible single prints. The November 23, 2012, high at 1754.7
+did not ﬁll the gap that extended up to 1761.3; long-term sellers remained in
+control. Once again, the importance of understanding timeframes and their
+attendant behaviors is vital. As short-term traders were covering shorts,
+short-term momentum traders began to pile on to the auction. Selling to
+these buy orders were long-term, opportunistic traders who were selling at
+the top of the trading range, which was de ﬁned by the very visual gap. As
+you can see from this example, there was a “seller for every buyer. ”
+However, the different timeframe participation reveals that the process
+cannot be explained so simplistically.
+An inside day followed the failed attempt to ﬁll the gap. An inside day is
+one form of balance. Within a couple of days, our two most important
+references—excess and balance, not price—have garnered our full attention.
+Earlier we outlined the three scenarios for preparing to trade balance; go
+with the downside breakout from the inside day. The above analysis was all
+published before the fact through a service offered at J Dalton Trading.
+Traders who were simply following rising prices and listening to price-based
+analysis were likely caught long as the market began to break. Additionally,
+these price-following traders were more likely to be buying breaks rather
+than selling rallies.
+Gaining an Edge
+You constantly read and hear about the importance of traders“getting an edge.”
+We have already discussed the importance of preparation, which builds the
+initial base for obtaining an advantage over those who are less prepared. Here,
+we’ll discuss two additional ways for gaining an edge —learning to read and
+interpret market structure, and becoming an odds-based trader.
+In Figure 7.7, you see December 14, 2012, represented by a one-
+dimensional, 30-minute bar chart on the left, and a two-dimensional Market
+Proﬁle on the right. The 30-minute bar chart lacks dimension and structure; it
+does not graphically depict the critical fact that a l lp r i c e sa r en o te q u a l.
+The Market Pro ﬁle shows the same open, high, low, and close, in
+addition to showing time and volume performance at each price. The wider
+a single price is, reading from right to left, the more time was spent at that
+price. Additionally, by applying the price /C2 time ¼ volume equation, we can
+estimate volume at each price level.
+308
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:17 Page 309
+While we are not technically Pro ﬁle traders (we employ a range of
+tools and interwoven analysis), we value the Market Pro ﬁle for its ability to
+reveal the inherent inequality in different prices —information you can
+leverage to trade more competitively. The multidimensional Pro ﬁle gives
+structure to the market ’s continuous two-way auction process. Learning to
+read and interpret that structure can provide you with a serious edge,
+because it helps you avoid the perils of price blindness.
+The study and interpretation of structure is a lifelong endeavor, as no two
+days are ever the same; this is an exciting and welcome challenge for many
+professional traders.
+The Fairest Price Revealed
+The example above depicts a structure that indicates a market that has gotten
+very short in the day timeframe. The POC, or fairest price at which business
+is being conducted, is the longest line reading from left to right. Selling that
+FIGURE 7.7 Conventional Bar Chart versus the Market Pro ﬁle Graphic
+309EXPERIENCE
+
+3GC07 05/14/2013 10:1:17 Page 310
+takes place below the fairest price is an indication of traders ’ willingness to
+sell futures below the current day ’s fairest price; traders refer to this as
+selling “short-in-the hole,” or selling short at poor prices. There isn ’t always
+a short-covering rally following this pattern. However, the odds of pro ﬁting
+from remaining short have decreased, and the odds of a rally to adjust short-
+term inventory have increased.
+The above example is from Friday, December 14, 2012, and was written
+about on Saturday, December 15th. The capture shown in Figure 7.8 was
+taken on Monday morning, December 17th, 33 minutes after the opening,
+and shows the early rally. You can never prove it was a short-covering rally.
+But from our experience, we ’re comfortable identifying it as such.
+Thinking in terms of odds will help keep you from becoming too focused
+on price, which will help keep you out of bad trades. You may not have
+wanted to go home long on the December 14th close, but taking home a
+short was against the odds. Market structure —not price —contained the
+information necessary to read Friday ’s market.
+Prior to the second edition of Mind Over Markets, we talked a lot about the
+POC, but since then this acronym has evolved into the more conceptual
+descriptor, fairest price —the fairest price at which business is being
+FIGURE 7.8 December 17th after Opening
+310
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:17 Page 311
+conducted. The last example revealed how the fairest price lens was
+employed to identify a particular market condition and opportunity. This
+was just one example of the power of the Pro ﬁle, and how it reveals the
+continuous two-way auction process in an evolving visual schema.
+Thinking Statistically
+Few of us naturally think logically all the time. Most of us are ruled by
+cascading waves of emotion, in ﬂuenced by our environment and the day ’s
+events. Statistical thinking is hard, because it requires focus and parallel
+processing, or thinking about several things at once. Some examples of this
+type of contextual thinking include simultaneously assessing current market
+direction, volume, and market structure— Proﬁle shape, daily settlement,
+who’s buying or selling, and overall trade location within the daily, weekly,
+and monthly bars. That’s a lot to keep straight and uncluttered in your brain.
+Traders are prone to overestimating how much they understand about the
+market by looking at price, and becoming overcon ﬁdent by the illusion of
+certainty. As Nassim Nicholas Taleb writes in The Black Swan (New York:
+Random House, 2007), “We tend to learn the precise, not the general. ”
+Nonlinear auctions occur when the illusion of certainty is shattered. And
+when opinions are revealed to be illusory, human behavior can become
+extremely erratic; nonlinear auctions often make some traders a lot of
+money, while destroying the majority of those who have difﬁ culty accepting
+what is actually happening in the market.
+& The Trader’s Dilemma
+In our last example, price was going lower. However, the odds of downside
+continuation were decreasing. The market is regulated through time—if you
+don’t use the opportunity to adjust your position and time runs out, the
+ﬁnancial consequences can be severe. Many traders are like new aggressive
+male drivers in that they know the dangers, but believe it could never
+happen to them. Understanding the odds adds a dimension to your thought
+process that not only alerts you to asymmetric opportunities, but also keeps
+you from becoming too focused on price and ending up on the wrong side of
+the trade.
+The best example of “The Trader’s Dilemma” was captured on ﬁlm over a
+two-day period in early October 2011 at DePaul University in Chicago. We
+were presenting and ﬁlming J Dalton Trading ’s Live Market Seminar . The S&P
+311EXPERIENCE
+
+3GC07 05/14/2013 10:1:17 Page 312
+indices had been declining for several days on poor volume and structure
+(volume should always be evaluated on a relative, rather than absolute,
+basis). A sound structural review begins with understanding the attempted
+direction on each day. Elongated structure that develops in the attempted
+direction is viewed as positive for directional continuation. Truncated struc-
+ture that develops in the direction of the auction is considered negative for
+continuation.
+As the ﬁnal day’s session began, Jim stated that, “This may be one of those
+days that sees the market open weak, but close strong. ” The odds appeared
+to be building against the shorts; most traders simply continued to press the
+current trend, as they were addicted to price movement. We have often
+referred to this trader dilemma as being mesmerized by price.
+During the session, traders sold each small rally, which was continually
+adding to the short inventory. With about an hour to go, Jim asked who was
+still short—a few nods indicated that some seminar participants were. Soon
+after, with less than an hour remaining in the New York pit session, the
+market rallied over 400 points.
+The dilemma occurs when traders are compelled to act immediately upon
+the information that indicates a struggling decline (in this example). Often,
+this information has to be “carried forward” until there is completion to the
+current auction. And completion generally occurs only after the laggard
+longs have completed their liquidation, along with the laggard shorts, who
+continue to sell.
+When do you cover your shorts and when do you go long? You want to
+cover your shorts when the odds are becoming overwhelming, even though
+the auction may not yet be complete. You may elect to be a little late in
+going long; the additional information you gain by being late may lower the
+risk of being wrong in a big way. Failure to exercise control and patience will
+likely result in you getting whipsawed.
+& The Most Important Omission from the First
+Printing in 1990
+In the ﬁrst printing of this book, we talked about buying and selling tails in
+Proﬁle structure. Tails represent short-term excess, while a lack of a buying
+or selling tail represents an auction high or low that has not been completed.
+We describe a lack of a buying or selling tail as a poor low ,o ra poor high .
+While the concept of tails, or the lack thereof, remains true, we have since
+312
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:17 Page 313
+developed a more nuanced appreciation for what causes poor lows and highs.
+The lack of a tail may indicate that the market has gotten too long when
+there is no selling tail, and too short when there is no buying tail.
+This understanding—like all understanding—evolved over time. It is the
+context that leads to the high or low that signals a deeper layer of meaning.
+Volume will often be below the relative volume for the past several days;
+tempo, or pace, will be halting or slow; and the Pro ﬁle will likely be more
+truncated. Once the inventory is adjusted, the market often returns to take
+out the initial high or low in order to complete the original auction—but this
+action doesn ’t always occur on the same day (one of the most damaging
+trader tendencies is acting too soon).
+The biggest disappointment is that there are no absolute answers .
+Continual practice and observation are required before this information
+becomes internalized, and can be appreciated and understood fully.
+Emotional Markets
+In a prior example, we reviewed the situation when a market gets too short
+over time. The mirror formation would indicate the inverse —the potential
+for a market that has gotten too long. A contextual understanding will likely
+include this inventory imbalance building over multiple sessions, with
+deteriorating volume and market structure (a Proﬁ le becoming less elon-
+gated). In the following example we will see a Pro ﬁle that quickly gets too
+elongated, usually within a single session (Figure 7.9).
+On December 13, 2012, the S&P indices broke hard and fast. As the
+market began to break, multiple short-term timeframe traders continued to
+pile onto the short side of the market —there was little thinking going on.
+Traders have often heard us say, “Traders do what works until it doesn ’t
+work anymore. ” Price-based traders continued to pressure the market on
+the following day; the trade to sell every rally was still working. However,
+inventory had become extremely short.
+As we discussed earlier in the book, an elongated Market Pro ﬁle is a sign
+of auction continuation. When the Pro ﬁle is too elongated, however, the
+result (as shown above) is often just the opposite. This kind of information
+can’t be internalized or even fully understood by reading a book —the
+process of internalization begins with knowing what to look for . In the above
+example, a day and a half prior to the recovery rally it was possible to begin
+to visualize the recovery. And consider that even while the market was
+auctioning lower, the potential for a short-covering rally was increasing.
+313EXPERIENCE
+
+3GC07 05/14/2013 10:1:17 Page 314
+A Landscape View of the Market
+It is highly unlikely that simple sy stems will win over any reasonable
+length of time. That ’s why serious professional traders begin with a
+landscape view of the markets —landscape referring to a bank of monitors
+lit up to display potentially interconnected markets. While a trader may be
+t r a d i n gas i n g l em a r k e t ,h eo rs h es h o u l db ea c u t e l ya w a r et h a to t h e r
+markets could impact that single market. Examples include:
+1. In some market environments, rising bond prices might in ﬂuence stocks
+negatively. In other situations, higher bonds prices might be seen as
+positive for equities.
+2. Depending upon the circumstance, a rising Dollar has the potential to be
+positive or negative for stocks.
+3. Crude oil is in ﬂuenced by its own fundamentals, the Dollar, and the
+economy.
+With accumulated experience, you learn to keep a constant eye on
+multiple markets, paying particular attention to sudden shifts in sentiment.
+FIGURE 7.9 S&P 500
+314
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:18 Page 315
+Personal Evolution
+There is nothing quite so compelling as r eal personal anecdote. As the lead author
+of this book, and a full-time trader, I (Ji m Dalton) would like to share a summary
+o fm yo w ne x p e r i e n c ew i t ht h eM a r k e tP r oﬁle. Hopefully this passage will provide
+some insight and inspiration as you continue on your quest to becoming an
+expert trader .
+From the beginning, I was skeptical about analysis that treated all prices as
+equal. After years in the markets, with a membership on the Chicago Board
+of Trade (CBOT) and a founding membership on the Chicago Board Options
+Exchange (CBOE), I came to the conclusion that fundamental analysis is
+generally too long term, often appearing out of touch with the market.
+Auction market theory, on the other hand, seemed to offer the most
+objective means of allocating the constant ﬂow of bids and offers.
+I embraced the idea that auctions are really mechanisms for price discovery .
+For example, if an auctioneer couldn ’t get buyers to raise their bids as he
+was attempting to get the auction underway, he would lower the bid. Once
+the auction got going, it usually took one of two courses. If the auction
+occurred as expected, rising prices would indicate that some bidders had
+their orders ﬁlled, while others dropped out as prices increased. Eventually,
+the auction would end as the last bidder bid. Volume decreased as prices
+rose—this was the expected course, as higher prices were cutting off buyers.
+The unexpected auction was far more complex and exciting: As prices
+auctioned higher, volume increased with new bidders continually entering
+the market. These kinds of auctions often end with an upward ﬂurry as the
+laggards arrive (once I was introduced to the Gladwell ’s Diffusion Model, I
+more fully appreciated the auction process in all its nuances).
+It was a much smaller step to grasp the concept of a continuous two-way
+auction process —auctioning from high to low, and low to high —than to
+consider the in ﬂuence of the different participants on the auction process.
+The Market Pro ﬁle served as an innovative way to organize these continual
+two-way auctions in such a way that speciﬁ c participant behavior could
+sometimes be visualized. I ’m often asked if the Pro ﬁle works. Or, more
+commonly, if it still works. The better question is this: “Is the Market Proﬁle
+a valid scienti ﬁc way to organize data? ”
+The answer to that question is a de ﬁnitive yes. The Pro ﬁle is constructed
+using a constant, time, on the horizontal axis, and a variable, price, on the
+vertical axis to form a distribution. Scientists have employed this method to
+study and observe data for generations. Personally, I would much rather
+315EXPERIENCE
+
+3GC07 05/14/2013 10:1:18 Page 316
+study organized data than unorganized data; the Pro ﬁle is simply a valuable
+tool for organizing objective information.
+To be clear, I ’m a trader, not a Pro ﬁle trader. However, the Proﬁ le has
+been invaluable to my analysis, and it has enabled my personal evolution
+through decades of reading and interpreting data in its ever-changing
+visualizations. The previous discussion around tails is a good example of
+how the Proﬁ le has enabled deeper insight into the patterns of human
+behavior that often emerge.
+Over time, our knowledge deepens through practice —and not just
+practice, but correct practice (remember that golf swing metaphor).
+& Hierarchy of Information
+When we begin to learn any skill we start with basic de ﬁnitions. As time
+goes on, we begin to internalize these basics. Then as we become
+competent, we have internalized enough information to, for example,
+play the piano well enough that the piece can be recognized by a patient
+listener. We are not alone at this stage —countless would-be artists can play
+that same tune well enough to be recognizable. In short, our skill level has
+no meaningful revenue potential at this stage.
+Reﬂect on how easy it has become for most of us to drive ourselves to the
+store, yet we’re still nowhere close to becoming a racecar driver—or even a
+New York taxi driver. If we want to advance professionally once the basics have
+been acquired, we must continue to pra ctice, learning one nuance at a time.
+Setbacks of course occur when we have acquired so many nuances that we have
+to begin to decide which are most important, as well as when a particular
+nuance becomes irrelevant under changing conditions. Think of this as ruling
+reason. For example, you may have six data points that suggest a positive bias for
+price direction, but the one observation that points to a negative bias outweighs
+those six. It is the ruling reason that drives your decision.
+As you advance toward proﬁcient and expert, the information that is most
+salient within the current context becomes easier to discern. A professional
+baseball coach doesn’t routinely have his players attempt to steal home, but
+under the right circumstances the risk/reward may be attractive enough to
+attempt such a bold gambit. Most successful professionals have identi ﬁed
+multiple mentors, and constantly look to coaches to keep them on track. But
+ﬁnding a coach that is truly knowledgeable (and affordable) is prohibitive for
+most people, traders included.
+316
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:18 Page 317
+Below, we have attempted to list many of the nuances that you must deal
+with every day. And while listing and describing them is far easier than
+internalizing them, we believe that once you have these nuances in mind,
+you will be in a better position to constantly observe them, honing your
+ability to effectively employ them as part of your trading strategy. An
+important part of this internalization process includes recognizing the
+changing hierarchy of this subtle information from day to day.
+& Timeframe Control—Who Is Dominating
+the Current Session?
+It will be more practical, in the earlier stages of your career, if you think in
+terms of day timeframe, and then “all the others.” But as you become more
+experienced, you will begin to see four timeframes: day, short-term,
+intermediate-term, and long-term.
+On days when the day timeframe is in control, the trading is likely to be
+restrained with lower volume, less range extension, and guided by very
+mechanical references. Among these references:
+1. The opening, which may be a day-timeframe guide for the entire day.
+2. Halfback, which is simply the center of the range, and provides a
+dynamic reference point that changes as the daily range extends on the
+high or low.
+3. Unchanged, or “unched” in trader lingo, which is simply the settle of the
+previous day.
+Additionally, the high and low from overnight trading —as well as the
+previous day, week, and month— will be very much in play. Weekly highs
+and lows are only relevant to the day trader if they are easily within range.
+When the day timeframe is in control, you are far more likely to experience
+nonexcess highs and lows, which simply indicate a lack of buying or selling
+tails. We also refer to these as poor or unsecured lows and highs. During
+these days, you ’re much more likely to see day timeframe inventory
+becoming too short or too long, with constant counter auctions to correct
+the day timeframe inventory imbalance.
+When the other timeframe is in control, the references listed above will
+be far less signi ﬁcant; in fact, long-term traders may not even acknowledge
+some of them as references. Day-timeframe traders attempting to apply
+these references (or anchors) when the other timeframe is in control are
+likely to get run over. How many times have we heard day- and short-term
+317EXPERIENCE
+
+3GC07 05/14/2013 10:1:18 Page 318
+traders say that they gave back three weeks of pro ﬁtable trading in one day?
+Many times we ’ve also heard it said, “If it weren ’t for that one day, my
+month would have been pro ﬁtable.” It is critical to day- and short-term
+traders to respect the dominance of the longer timeframes, who always
+trump the actions of the shorter timeframes.
+The other timeframe is more likely to recognize a multiple day trading
+range. Interchangeable terms are bal ance areas or trading brackets, highs
+and lows, weekly and monthly extremes, un ﬁlled gaps, and common
+knowledge moving averages. More al ert and experienced day-timeframe
+t r a d e r sw h oa r ea b l et oq u i c k l yr e c o g n i z ew h o’s in control pile on to the
+auctions driven by the longer timefra me. These adaptable day traders shift
+their strategy and tactics from more mundane rotational trading to
+momentum trading. The less experienced day trader is fading or going
+against the action of the longer timeframes. The addiction to price —the
+temptation to sell at a price higher than they could previously, or buy at a
+price lower than they could previously —cannot be resisted . . . they step
+in front of the proverbial train.
+& Markets Are Visual
+A standard bar chart is the best way to identify visual references, such as
+trading range highs and lows, as well as weekly and monthly extremes. Most
+people have a tendency to view the 24-hour electronic bar chart rather than
+view a bar chart that includes the pit sessions only. As of this writing, the
+New York or Chicago pit sessions are still the center of trading for most U.S.
+listed equities and world commodities. For this reason, we view a bar chart
+for the U.S. pit session, and may separately view 24-hour bar charts,
+particularly for the currencies. We do this so that we can view gaps between
+the U.S. day sessions. We de ﬁne a gap as an opening that occurs outside of
+the previous day’s high or low (we don ’t measure gaps from the close of the
+prior day). We also view U.S. day session bar charts for daily, weekly, and
+monthly trading ranges and excess highs and lows. This affords us an
+opportunity to see visual areas on the bar charts that may be destinations for
+current directional auctions, hereafter referred to as “destination trades. ”
+We are often asked why we use bar charts, rather than composite
+Proﬁles, for long-term charts. The reas on is that long-term, composite
+Proﬁles can contain too much information, and hide important structural
+information such as the gaps and trading range highs and lows we just
+318
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:18 Page 319
+discussed. Additionally, signi ﬁcant references— points such as daily,
+weekly, and monthly highs and lows —may blend into the composite,
+where they are lost.
+Destination Trades
+Destination trades are far easier to grasp when you appreciate what
+timeframe is dominating, as well as the visual nature of the markets ’
+prominent reference points. Once a directional auction gets underway, the
+auction tends to travel to a very visual reference. For a day timeframe trade,
+for example, the reference may be the previous day ’s high or low, a three-
+day high or low, or to the top or bottom of a gap.
+The destination for a long-term trade may be from a ﬁve-month bracket
+high or low to the opposite extreme of that bracket; it may take days, weeks,
+or months to reach the destination. Of course destinations don ’t have to be
+reached, but they always serve as benchmarks to chart market progress. We
+often say, “Put the trade on and monitor for continuation. ” Understanding
+possible destinations will help you maintain a better perspective of the
+multiple auctions, and help you better gauge your position ’s performance.
+For example, it is not uncommon to have a long-term auction to the upside
+with an intermediate-term corrective auction to the downside, as well as a
+day timeframe trend day to the upside. Employing destination areas from the
+bar charts will help you sort out this potentially con ﬂicting data, and keep
+this information out of the abstract.
+The Opening
+The Market Pro ﬁle is a time-sensitive, evolving database that records the
+market’s continuous two-way auction process, the study of which is termed
+Auction Market Theory. The opening is the ﬁrst recorded data point each day;
+we want to observe if the market opens within balance (within the previous
+day’s range) or out of balance (outside of the previous day ’s range). Of
+course, in or out of balance is a matter of degree. If we opened just four ticks
+below yesterday ’s high, for example, we would still be in balance.
+However, the odds are higher that the market will trade out of balance
+to the upside, or failing that, begin to trade toward the previous day ’s low.
+The more out of balance we are to begin the day, the greater the
+opportunities; the more out of balance we are, the greater the odds that
+the other timeframe is responsible. Remaining within balance limits traders
+319EXPERIENCE
+
+3GC07 05/14/2013 10:1:18 Page 320
+to much smaller opportunities. When in balance, the odds are also much
+greater that trading is being dominated by the day timeframe.
+Trends
+We have simpliﬁed the timeframes down to two. For this discussion, we will
+determine the direction of the long- and short-term trend. The de ﬁnition of
+a trend is entirely dependent upon your own timeframe. At a minimum, we
+generally want to trade with the direction of the short-term trend. And if
+you are trading against the trend, you want good trade location, and you
+want your trade to work quickly. Trade location is the best risk control we
+have available. Let ’s review an example (Figure 7.10).
+Remember, these concepts are applicable to all timeframes —from 30-
+minute bars to daily, weekly, monthly bars, and so on.
+1. The current trading range evolved from the nonlinear break in early
+September 2012. You will often ﬁnd that these types of breaks (or
+rallies) deﬁne the extremes of the brackets that develop thereafter. This
+initial range is validated with the Excess Low 2 to the Excess High 3.
+2. If you look to the left of the Excess Low 2 you will see four weekly lows;
+the excess low occurred when price explored below the prior four
+weekly lows and found aggressive opportunistic buyers responding to the
+lower prices. We refer to this attempt to break below the trading range’s
+lower extreme and the rejection that followed as a downside breakout
+FIGURE 7.10 U.S. Dollar Index as of December 21, 2012
+320
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:18 Page 321
+failure. This is often a strong signal that change has occurred, and
+provides attractive trade location. Remember:Trading is about change, and
+without change there are no meaningful opportunities. Excess marks the
+moment of change.
+3. The short-term auction to the upside ended with the excess high. Excess
+and balance are the two most powerful concepts we employ. The rally
+began with a look below the four-week balance that led to the Excess
+Low 2 and signaled the start of a new upward auction. The weekly one-
+timeframed higher until Excess High 3 formed. One-timeframing occurs
+when, in the case of a rising market, the next weekly low does not take
+out (trade below) the low of the prior week. Of course, it is a mirror
+image for a declining market when the next weekly high does not take
+out the prior week ’s high. One-timeframing occurs in all timeframes.
+You want to respect the direction of the one-timeframing auction, and in
+most instances trade with it.
+4. Following Excess High 3, the Short-Term Trend 4 rotated back down.
+This excess marked the end of one auction and the beginning of a new
+auction to the downside.
+5. The destination trade was to the bottom of the trading range; the prior
+Excess Low is seen as the potential destination. The identi ﬁcation of the
+potential destination was based upon experience and observation. As we
+approach the destination, the risk for the shorts has increased and the
+odds of remaining pro ﬁtable in the short position have deteriorated.
+Momentum traders often get caught at these levels as momentum is
+often the highest at excess lows and highs. Remember, excess is mostly
+the result of momentum traders taking the auction to extremes. Excess is
+identiﬁed after the fact —after the innovator has stepped in to oppor-
+tunistically fade the laggard momentum traders.
+6. The weekly settle following the completion to the destination.
+Reﬂect on the risk/reward at different levels along the continuum from high
+to low. This same analysis is relevant to all timeframe trades. For day traders,
+we suggest using the daily Market Proﬁle, and placing a green pin on the Proﬁle
+for each buy, and a red pin for each sell. After the day is over, review your
+overall trade location—if a majority of the pins are within the fattest portion of
+the Proﬁle, then you are trading with the majority; you are not getting an edge
+and are unlikely to be pro ﬁtable. If too many of your green pins are near the
+higher end of the Proﬁle, and the red pins are near the lower portion, then your
+trading is of the laggard category, and you are likely to get whipsawed.
+321EXPERIENCE
+
+3GC07 05/14/2013 10:1:18 Page 322
+Daily Perspective
+Every day, we seek a balanced perspective by seeking to determine the
+nature of any existing trends, which timeframe is dominating, whether
+the opening is in or out of balance, and so on, as well as the opportunity that
+each of these situations reveals —trade location, potential visual destina-
+tions, and evolving structural cues.
+Cognitive Dissonance
+A l lh u m a n sf e e la na c u t ed i s c o m f o r tw h e nw eﬁnd ourselves holding two
+opposing thoughts. This is an extremely common emotion shared by
+traders. But cognitive dissonance can actually be positive for those traders
+who are willing to think through the source of that dissonance. For
+example, it is powerful to recognize that a market is rising, but the higher
+it goes without conﬁ rming structure and volume, the better the downside
+opportunity to follow. The trend m ay be your friend, but it is equally
+important to recognize when that trend is ending. Being prepared for
+change affords us the best trad e location and opportunity. Let ’ss e et h i s
+process in action (Figure 7.11).
+As we approach the end of the Second Edition of Mind Over Markets , our
+examples are getting more complex. Figure 7.11 serves to establish the
+background for this discussion.
+FIGURE 7.11 Treasury Bonds
+322
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:18 Page 323
+Hopefully, by this point you ’re feeling like you did the last time you
+visited your ophthalmologist —as you sat behind the refractor staring at
+rows of fuzzy letters, you noticed how they came in and out of focus.
+Hopefully this is occurring now as the layers of information that have been
+presented are beginning to form a recognizable whole.
+1. Markets continually auction from high to low, and low to high. This
+example begins with an excess high. An excess high marks the
+completion of one auction and the beginning of a new auction. It is
+always helpful to ask yourself if the current auction has been
+completed. Excess is one way that an auction can end, but it is not
+uncommon for an auction to be temporality suspended as a result of
+inventory getting too long or too short. This leads to short-term
+counter-auctions. We often say, “The market has to take care of
+current business ﬁrst.” Regardless of whether the long-term trend is up
+or down, these moves often create short-term inventory imbalances
+that need to be adjusted.
+2. Following an excess high, the market gaps lower. The message behind a
+gap is that a total reorientation in thinking has taken place, along with the
+market’s perception of value. A gap is another form of excess. The
+combination of an excess high followed by a gap deserves respect.
+3. The possibility of a suspended intermediate-term auction presents itself
+as a short-term counter-auction begins. 1 There is never any certainty
+until after the fact. However, as you become more skilled at reading and
+interpreting the market’s two-way auction process, you can better assess
+the odds that it was a suspension.
+4. A clear excess low is revealed. Remember, excess and balance are the
+two most powerful trading concepts we deal with.
+5. Following the excess low, the market begins to one-timeframe higher.
+One-timeframing is an important piece of auction information; it is
+generally ﬁnancially dangerous to trade counter to one-timeframing.
+6. An excess high forms.
+7. An inside day —a form of balance— develops following the excess high.
+The general trading rule is to go with any breakout from balance,
+which marks the start of a new auction. Once again, change has
+occurred.
+1 Notice also that these two similar weekly lows lack excess—they are considered a poor or
+unsecured low, albeit on the daily bar chart. We will come back to this later in the
+discussion.
+323EXPERIENCE
+
+3GC07 05/14/2013 10:1:18 Page 324
+Take a moment to re ﬂect back on the suspended auction discussed under
+item 3. The poor low that formed suggested that it would be revisited or
+repaired at some time in the future, as there was no excess—in other words,
+no aggressive buying that led to an excess low.
+Recording and carrying this information forward is important for reading
+the subtleties of the continuous two-way auction process. Many traders
+complain that this type of information is simply too ambiguous, yet the
+market’s best opportunities are often hidden in the subtleties of market-
+generated information.
+Having reviewed the overall market and a series of auctions, it’ s time to
+transition to the real discussion.
+The previous example shown in Figure 7.12 included a suspended
+downward auction followed by a market that was ﬁnding ways to work
+itself higher. We suspect that there were two underlying causes for the
+auction going higher:
+1. The market had gotten extremely short following the excess high seen in
+our ﬁrst daily bar chart.
+2. The Federal Reserve had reaf ﬁrmed its decision to support the bond
+market by keeping rates low.
+In Figure 7.12, you notice that each day ’s low was established in the
+initial pit session 30-minute Y period, which allows us to easily determine
+that the attempted direction was up. The basic question that we ask each day
+FIGURE 7.12 Excess High Marked on the Previous Daily Bar Chart
+324
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:19 Page 325
+is: “What was the market trying to do, and how effective was the effort? ” A
+solid attempt to trade higher would begin with value beginning to develop
+higher, which we see revealed in the Pro ﬁles. Additionally, the Pro ﬁle
+structure would be much more elongated, with most prices attracting no
+more than ﬁve or six TPO prints. In the above example, some prices
+attracted as many as 10 letters —a lot of time was spent trading at these
+prices. This is not a science, but rather the art of reading and interpreting
+market structure. Some markets are open for shorter periods, while others,
+like bonds and stocks, are open for longer periods. The amount of time spent
+trading at a particular level, relative to the pit session hours, affects our
+analysis of this data.
+On a solid day, the market is more likely to settle near the higher end of
+the range. In the above example, the settle of each of the last two days is well
+off of the highs. At the time, I found myself holding two contrasting opinions:
+1) The larger auction was down and had been temporarily suspended, and
+2) the short-covering and short-term momentum buying was occurring,
+which was related to the Federal Reserve’s FOMC release. We always want
+to trade value, and value was developing higher each day; no matter what my
+opinion of the long-term, you don ’t want to fade or go against value.
+This is a good opportunity to re ﬂect back on systems that trade price. In
+this instance, price was trading higher each day. Yet, while value was also
+trading higher, the Market Pro ﬁles were revealing structural weakness
+that demonstrated slowing momentum. The odds of upside continuation
+were weakening, while the odds of a market reversal were increasing. The
+break that began on Friday, December 7, 2012, took the market down
+approximately $5,000 per contract ov er a period of six days before a new
+excess low emerged. The suspended auction that we discussed earlier was
+revisited and repaired, meaning that the poor, or in this case suspended
+auction, no longer existed.
+Imagination
+The career of a professional trader is largely dependent upon his or her
+imagination—if you can ’t imagine what might occur, it will be dif ﬁcult for
+you to recognize market opportunities as they arise. You will end up taking
+small proﬁts and fading larger opportunities that lead to net losses, when a
+chance for larger proﬁt was right in front of you. We foresaw such a scenario
+in real time when we discussed a similar market situation while recording
+our Live Markets Seminar in October 2011.
+325EXPERIENCE
+
+3GC07 05/14/2013 10:1:19 Page 326
+In the above example, a substantial opportunity was identi ﬁed through
+positive cognitive dissonance; the dissonance was observing one rising
+auction and sensing that a reversal was probable. The deteriorating auction,
+when combined with carrying forward information conveyed by the
+suspended auction, allowed us to imagine and capitalize on a large
+opportunity to the downside.
+False Certainty
+Traders are prone to overestimat e how much they understand about the
+markets by looking at price, which often causes them to become
+overconﬁdent. Nonlinear auctions occur, as we have often stated,
+when the illusion of certainty is shattered. I ’m writing this on Sunday
+morning, December 23, 2012; during t he electronic trade on Thursday
+evening, December 20, such an illu sion was shattered, which brie ﬂy
+took the S&P indices limit down. Let ’s examine the market leading up to
+this break.
+The ﬁnal line in our daily S&P Pre-Market Update , published just prior to
+the break, read: “I continue to be concerned regarding underlying structure.
+Thursday’s anomalies contribute to my concern. ” This was an odds-based
+comment—I certainly didn’t foresee a limit down move in just a few hours.
+However, the odds of holding long inventory appeared to be extraordinarily
+high. Much of this conclusion was based upon structural analysis, which was
+similar to the analysis discussed in the last bond example. Two additional
+contributing observations are discussed below.
+Anomalies
+An anomaly, as described under the glossary on our website, is a single price
+or price level that lacks symmetry —an unusual structural arrangement in
+the Market Proﬁle. An anomaly represents structural weakness. Learning to
+spot anomalies is the ﬁrst step toward understanding the pivotal information
+that anomalies provide. See the Market Pro ﬁle from Thursday, December
+20, 2012, in Figure 7.13.
+The Proﬁle shows a single price anomaly, as well as a price-level anomaly.
+In addition, there was a series of poor lows—another indication of structural
+weakness.
+Markets in Pro ﬁle, published in 2007, discusses timeframes extensively.
+When longer timeframes are active in the market, they tend to be more
+326
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:19 Page 327
+aggressive on the highs and lows. Their interest will be more evident
+through single-print buying and selli ng tails. When tails are nonexistent,
+the higher and lower structural portions of the Pro ﬁle lack excess. In the
+above S&P example, the lack of buying tails for three successive days is
+an indication that the market is being dominated by short-term, weaker-
+hands traders. These are the traders that impulsively liquidate and
+reverse their positions at the ﬁrst sign of a problem. A single poor
+low represents one data point, whi ch I give limited attention. But
+multiple poor lows represent expon ential risk to those holding long
+positions. The graphic in Figure 7.14 shows that risk as the market
+traded limit down.
+FIGURE 7.13 Market Pro ﬁle, Thursday, December 20, 2012
+327EXPERIENCE
+
+3GC07 05/14/2013 10:1:19 Page 328
+Market Logic
+It is not unusual for market logic to supersede all other analysis and
+understanding. During the period leading up to Thursday ’s overnight limit
+down break, short-term traders—who were afraid that they would miss the
+anticipated rally following a favorable outcome between the president and
+Congress to keep the country from falling off of ﬁscal cliff— couldn’t buy
+enough. As often happens, they were misguided in their actions and paid a
+severe price. Additionally, many reversed their positions only to experience
+another whipsaw.
+FIGURE 7.14 Exponential Risk as Market Traded Limit Down
+328
+MIND OVER MARKETS
+
+3GC07 05/14/2013 10:1:19 Page 329
+Other examples of market logic include what didn’ t happen; almost all
+traders can accurately report what actually occurred during a trading
+session, but professional traders re ﬂect on what didn’t happen. What could
+have happened and didn ’t is often extremely valuable information. For
+example, when a negative Monthly Jobs Report fails to lead to a declining
+market, the market will likely rally —those left staring at the report are
+unable to trade with the market, and experience negative cognitive
+dissonance.
+As we ’ve often stated, the Market Proﬁ le is a valuable analytic tool for
+recording and interpreting the market, but it should not be employed in a
+vacuum.
+& We Are All Day Traders
+No matter what timeframe trader you are, we are all day traders on the day
+we enter and exit a position. And how we enter our initial trade, no matter
+our timeframe, will ultimately in ﬂuence our subsequent actions. Under-
+standing that in ﬂuence—both positive and negative —is vital to success.
+Positive psychology is an important element for successful trading; knowing
+how your emotions in ﬂuence your behavior is just as important as under-
+standing the fundamental market dynamics discussed in this book. For
+example, most traders are far too eager to get involved as the market opens,
+for fear of missing an opportunity. When such a feeling is controlling you,
+the odds are good that you ’ll make an impulsive trade as a result. It is
+common knowledge that impulsive trades seldom work out.
+When markets open within balance relative to the previous day ’s range,
+the opportunities are usually limited, and it’s probably best to wait for better
+trade location. In this situation, the additional information gathered while
+waiting will give you a more complete, coherent picture of who is driving
+market behavior. View the opening on a continuum relative to the previous
+day’s range—the closer to the center of the range, the lower the odds that
+you need to trade early; the closer you are to the previous day ’s extremes,
+the more likely that you can bene ﬁt from early entry. The more out of
+balance the market is relative to the center of the range, the greater the
+opportunities. Attractive opportunities usually develop around gap open-
+ings, as gaps reveal the ultimate out-of-balance experience. The bigger the
+gap, the smaller the odds that the gap will beﬁlled during the current trading
+day. This may feel counterintuitive, but the bigger the gap the more likely
+329EXPERIENCE
+
+3GC07 05/14/2013 10:1:19 Page 330
+that longer timeframe traders are caught the wrong way, and will have to
+trade in the direction of the gap to adjust their existing inventory.
+Free from distractions, we continue until we reach our goal ...
+While it may seem strange to quote a swami in a book on trading, we can
+think of no better goal than the one commonly described by wise folks
+throughout the ages: We must free ourselves from attachment to desired outcomes if
+we are to see the world as it really is . In reading this book, you have made
+progress on your path to becoming a successful trader. Over time, you will
+transform these insights into instincts in the kiln of experience. And those
+instincts will help you rise above the distracting maelstrom of con ﬂicting
+information with a broader, more holistic market perspective. You will
+begin to understand the big picture, while also participating in the daily
+minutia—that is the hallmark of a professional trader.
+Developing this level of market understanding is not an easy process.
+Most people ﬁnd it impossible to even parse ambiguous, con ﬂicting
+information, let alone transcend it. But armed with awareness, you have
+the ability to separate yourself from your competitors, most of whom are
+lost in the shallows of price and opinion. You have the opportunity to forge
+your own path toward expert. Good luck on your journey!
+330
+MIND OVER MARKETS

@@ -1,0 +1,2070 @@
+3GC04 05/16/2013 15:15:58 Page 59
+CHAPTER 4
+Competent
+L
+et us think back for a moment to David, the aspiring pianist. David
+reached the third level of learning and became a competent pianist after
+many months of study and practicing the basics. He began to see each song as
+a whole, a certain expression to be performed with a de ﬁnite goal in mind.
+He still played by reading the notes but achieved continuity in his playing.
+In this chapter, we will complete the study of the basic concepts and
+theories behind evaluating market-generated information through the
+Market Proﬁle. We will give a thorough discussion of practical applications
+to day and longer timeframe trading. By the close of Competent, more of
+the big picture will be revealed as the basics merge together to make you a
+competent trader.
+& Doing the Trade
+All reasonings concerning the matter of fact seem to be founded on the
+relation of Cause and Effect . . . . I shall venture to af ﬁrm that the
+knowledge of this relation is not in any instance attained by learning a
+priori, but arises entirely from Experience.
+—David Hume
+Knowledge arises from experience. Just as a musician practices diligently
+to become a concert pianist and an athlete spends uncounted hours on the
+court to become a great tennis player, a trader must gain experience through
+actual trading to become an expert trader.
+Any effective performance is a combination of knowledge, skill, and
+instinct. With each trade, you put your knowledge, your understanding, and
+59
+
+3GC04 05/16/2013 15:15:58 Page 60
+your experience on the line to be judged by the market. Clearly, it is necessary
+to “do the trade ” to learn. Experience provides the con ﬁdence to overcome
+such barriers as fear, hesitancy, and inﬂ exibility.
+We introduce the psychological side of trading here for good reason. By
+the end of the Advanced Beginner stage you should be incorporating what
+you have learned and will continue to learn into your trading technique. We
+will continue the discussion of the “you” portion of trading once all the
+mechanical aspects of the Market Pro ﬁle have been covered. Remember:
+Trading is the link to experience and knowledge.
+& Section I
+& Day Timeframe Trading
+Mike Singletary of the Chicago Bears was the National Football League ’s
+Defensive Player of the Year during the 1988 football season. Considered by
+many to be the ﬁnest linebacker to play the game, Singletary’s all-pro ability
+transcended his physical strength and agility.
+As captain of his defensive team, he would attempt to, in effect, read the
+offense. As simple as this may sound, it is a complex process that involves
+both long- and short-term analysis. Singletary spent hours preparing for each
+game, studying play charts, game ﬁlms, and player statistics. When the game
+started, he knew exactly which plays the opponent had used in every possible
+situation, what formations these plays were run from, and who the key
+players were in each play. In other words, Singletary did his long-term
+homework and, based on the opponent ’s past performances, entered each
+game with speci ﬁc defensive plans in mind.
+After the opening kickoff, however, Mike Singletary did not actively
+think about the charts and playbooks —he didn ’t have time. It is here that
+Singletary’s expertise shined. The game ﬁlms and technical information
+were, in a sense, a holistic image in his mind. He would act intuitively,
+recognize patterns, and quickly direct the defense. His expectations coming
+into the game served as guidelines, but he actively assimilated his play to the
+evolving offense.
+The opposing team ’s offensive coach would change his strategy and
+composition of plays with every game in an attempt to throw players such as
+Singletary off guard. The ability to recognize such changes in time to stop the
+play is what makes an expert linebacker.
+60
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:15:58 Page 61
+An experienced day timeframe trader follows the same sort of evaluation
+process Mike Singletary used to. He or she begins each day with a set of
+expectations that serve as guidelines, based on the market ’s past perform-
+ance. The trader studies factors such as long-term market direction, recent
+value area placement, and the opening call (all topics to be discussed in this
+section). Once the market opens, the trader switches to a more intuitive
+mindset, molding expectations to the developing structure, such as the
+opening type, the open ’s relationship to the previous day ’s value, and
+the auction rotations. Like Mike Singletary, the experienced trader knows
+that the market will seldom develop patterns identical to those that have
+happened in the past. The ability to recognize these subtle changes as they
+occur in the marketplace is what makes an expert trader.
+In this section, we will study important structural reference points in the
+order that they occur in the unfolding market, beginning with the open and
+ending with the close.
+& Day Timeframe Directional Conviction
+Recall for a moment the two big questions introduced at the end of Chapter
+3. The ﬁrst was “Which way is the market trying to go?” The second was “Is
+it doing a good job in its attempt to go that way? ” Both of these questions
+relate directly to the concept of market con ﬁdence and directional convic-
+tion. The sole purpose behind interpreting other timeframe activity is to ﬁnd out
+which way the market is trying to go .
+If you know which other timeframe participant is in control in the day
+timeframe (or that neither is in control) and with what level of con ﬁdence
+they have entered the market, then you can successfully answer the two big
+questions and position your trade accordingly. We will now discuss how to
+evaluate market con ﬁdence and directional conviction, emphasizing their
+effect on estimating the day ’s range. We will start with the ﬁrst available
+measure of market sentiment, the opening call.
+Opening Call
+During one of our advanced trading seminars, a successful ﬂoor trader asked
+an intriguing question: “If the opening exceeds or fails to make its opening
+call, can that also be considered recordable initiative or responsive activity,
+even though the market never actually traded there? ” The answer, as you
+will see, is clearly “yes.”
+61COMPETENT
+
+3GC04 05/16/2013 15:15:59 Page 62
+Day timeframe trading strategy begins with the succession of early-
+morning calls that indicate where the market will open. Opening calls
+can occur at any time —from two hours before, to just a few minutes prior
+to the actual opening. Observing the succession of calls as the market nears
+its open and the call closest to the opening bell is one of the ﬁrst important
+pieces of information available to the day timeframe trader.
+In the last few minutes before the day ’s actual open, the largest and most
+active accounts have direct access to the trading ﬂoor through on- ﬂoor
+telephone clerks. The telephone lines to these large accounts are often left
+open during this period, providing continuous and almost instant commu-
+nication with the trading pit. As early indications of price ranges are relayed
+to off-ﬂoor accounts around the world, they often attract the attention of the
+longer timeframe traders, leading them to place orders. As these orders are
+signaled into the pit, they are seen and communicated to other off- ﬂoor
+accounts, which in turn may stimulate additional orders. In a sense, the
+auction is actually underway before the market opens. This preopening
+auction process, although invisible to most, is often as important to
+evaluating market direction as the day ’s actual trade, for it is composed
+almost exclusively of other timeframe participants.
+If the early call is perceived as too high or too low, opening call price
+levels and the eventual opening price can change quickly. What the astute
+ﬂoor trader at the seminar recognized is that the information available before
+the opening is often as valuable as looking at a tail on the Market Pro ﬁle
+graphic. For example, if the ﬁrst call is an expected opening around 87 to 19,
+but the actual opening takes place at 87 to 12, there is, in a sense, a seven-
+tick, hidden selling tail. That tail will be responsive or initiative depending
+on where it is located in relation to the previous day ’s value area (just like a
+visible tail).
+The Open
+Experienced day timeframe traders start each trading day with a ﬁrm
+knowledge of recent market activity, much like Mike Singletary would study
+ﬁlms and playbooks before each game. They have done their homework and
+watched the opening call to develop some idea of what to expect during the
+day’s trading.
+When the market opens, less experienced traders may wait for the initial
+balance to develop, thinking that there is little information or little to do
+prior to the development of structure. Seasoned traders, however, know
+62
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:15:59 Page 63
+that the ﬁrst half hour of trade establishes one of the day ’s extremes in the
+large majority of cases. As accurate as this fact may be, it is of little value
+unless a trader can identify which extreme will hold throughout the day. The
+activity occurring during the formation of the initial balance (many times,
+just the ﬁrst few minutes) often enables a trader to identify which extreme
+has the greatest holding potential. This knowledge alone can play a large part
+in forming a trader ’s day timeframe strategy.
+The Open as a Gauge of Market Conviction After the opening call, the
+ﬁrst few minutes of the open provide an excellent opportunity to observe
+and evaluate the market ’s underlying directional conviction. With an
+understanding of market conviction, it is possible to estimate very early
+on where the market is trying to go, which extreme is most likely to hold (if
+any), and even what type of day will evolve. In other words, the market ’s
+open often foreshadows the day ’s outcome.
+Four distinct types of opening activity provide a good indication of the
+level of directional conviction and which extreme is most likely to hold
+throughout the day. These labels are not carved in stone, however, and
+should be used only as a guideline for learning. Like the day types discussed
+in Chapter 2, the importance is not in the labels but in the level of market
+directional conviction that is displayed. The four types of opens are:
+1. Open-Drive
+2. Open-Test-Drive
+3. Open-Rejection-Reverse
+4. Open-Auction
+Open-Drive The strongest and most de ﬁnitive type of open is the Open-
+Drive. An Open-Drive is generally caused by other timeframe participants
+who have made their market decisions before the opening bell. The market
+opens and aggressively auctions in one direction. Fueled by strong other
+timeframe activity, price never returns to trade back through the opening
+range. Figure 4.1 illustrates the Open-Drive.
+On April 10, copper opened above the previous day ’s value area and
+promptly trended upward. The strong, driving activity on the part of the
+buyer indicated a high level of market con ﬁdence. Figure 4.1 shows an
+aggressive 12-tick initiative buying tail in A period that ignited a Double
+Distribution Buying Trend day. In the majority of cases, the extreme left
+behind after an Open-Drive will hold for the entire day.
+63COMPETENT
+
+3GC04 05/16/2013 15:15:59 Page 64
+FIGURE 4.1 Open-Drive in Copper, April 7 and 10, 1989
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+64
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:0 Page 65
+The market’s behavior during an Open-Drive open can be compared to a
+thoroughbred racehorse just as the bell sounds and the gates swing open.
+Both the market and the racehorse explode with con ﬁdence running high—
+their goals are obvious and their direction clear. If a trader expects to trade
+such a market, he must act quickly or be left in the dust.
+Open-Drive activity sends clear signals to the trader regarding the type
+of day to expect —a Trend or Normal Variation day. It also enables
+the trader to enter positions earlier, before con ﬁrmation by structure.
+Examine Figure 4.1 again. Notice the difference between the trade location
+for longs entered during the A period tail or the B period pullback, versus
+longs entered with range extension in C period. On this day, both would
+probably have resulted in pro ﬁtable trades; however, A and B period longs
+gained much better trade location. Understanding Open-Drive activity helps
+traders stay one step ahead of structure .
+The extreme established by the Open-Drive remains a reliable reference
+point throughout the day. If the market eventually returns to trade through
+the open and erase the tail, the trader is alerted to the fact that conditions
+have changed and trades should be exited.
+Open-Test-Drive An Open-Test-Drive is similar to an Open-Drive, except
+that the market lacks the initial con ﬁdence necessary to drive immediately
+after the opening bell. During this type of open, the market generally opens
+and tests beyond a known reference point (previous day ’s high or low,
+bracket top or bottom, etc.) to make sure there is no new business to be done
+in that direction. The market then reverses and auctions swiftly back through
+the open. This activity, a failed initial test followed by a drive in the opposite
+direction, often establishes one of the day ’s extremes. An Open-Test-Drive
+provides the second most reliable type of extreme after the Open-Drive.
+Figure 4.2 illustrates an Open-Test-Drive occurring in soybeans.
+The Open-Test-Drive is a classic example of how the human elements so
+often inﬂuence market behavior. In Figure 4.2, soybeans had been balancing
+(as is evidenced by the successive days of narrowing, overlapping value),
+following a sharp break to the downside on April 3 that established a new
+long-term low at 708. When a market is in balance, there is little directional
+conviction among the participants. Traders need con ﬁdence if they are to
+participate in a sustained move in either direction. Thus, in the case of the
+soybean market on this day, before other timeframe buyers could begin an
+up auction with any degree of conﬁdence, they needed to test below the 708
+longer term low to see if lower prices attracted new activity (new other
+65COMPETENT
+
+3GC04 05/16/2013 15:16:0 Page 66
+timeframe sellers, in this case). When the test below actually discouraged
+activity, buyers could then probe to the upside with conviction. The
+result was an Open-Test-Drive that brought in increased activity as
+soybeans auctioned higher. As the saying goes, sometimes markets need
+to “break to rally ” and “rally to break. ” Oftentimes, participants need the
+security of knowing what is below the lows or above the highs before they can move
+t h em a r k e tw i t hc o nﬁdence.
+FIGURE 4.2 Open-Test-Drive in July Soybeans, April 3 to 10, 1989
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+66
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:0 Page 67
+In hindsight, the soybean market activity on April 10 and the ideal trades
+that should have been entered are relatively easy to see and understand. In
+reality, however, pulling the trigger and placing a trade was an extremely
+difﬁcult task. Let us evaluate the situation confronting soybean traders on
+this day. First, the long-term auction was down. Second, the previous ﬁve
+days had recorded basically overlapping value areas, indicating balance. And
+third, on the 10th, the initial breakout appeared to be to the downside.
+When the market opened and swiftly auctioned below the balance area lows,
+it was easy to assume that price was going to move substantially lower.
+When price stalled around 704 1/2, it was difﬁ cult to remain objective.
+The breakout to the downside was initiative activity, which should have
+brought in new activity and displayed immediate continuation —but there
+was no follow-through. When the breakout failed and price began to auction
+higher, longs should have been placed with the knowledge that the price
+probe below the balance area lows had actually shut off activity (longs should
+have been entered when price returned to the region of the previous day ’s
+value area, if not sooner).
+This trade was extremely dif ﬁcult to execute because it ﬂew in the face of the most
+recent market activity . Even if a trader possesses a sound enough market
+understanding to recognize such an opportunity, the ability to execute still
+depends on the power of his or her own self-understanding. The anxiety
+created by the thought of placing a trade against strong opposing activity
+often inﬂuences a trader’s ability to trade rationally. This is where the power
+of experience takes over. As you begin to personally witness and then
+experience more and more of these unique opportunities, you will gradually
+build the self-conﬁdence required to become a player, instead of a spectator.
+The strategy for Open-Test-Drive days is similar to that of the Open-
+Drive, with the understanding that the tested extreme has a slightly lower
+probability of holding. Again, look for a Normal Variation or Trend day to
+develop. The odds favor placing trades in the direction of the driving activity,
+as close as possible to the tested extreme. However, during this type of open
+(like the Open-Drive), placing the trade early is more important than the
+immediate trade location. If you wait to buy a pullback or wait to get perfect
+trade location, you will often miss the opportunity altogether.
+Once price has driven in one direction, it should not return to the point
+where the drive began, because the participants who initially drove price
+should still be willing to act in that area. A return through the opening range
+often indicates that conditions have changed and the Open-Test-Drive
+extreme is no longer a reliable trading reference point.
+67COMPETENT
+
+3GC04 05/16/2013 15:16:1 Page 68
+In the Open-Drive and Open-Test-Drive, the initial extreme is established
+by the early entry of an aggressive other timeframe buyer or seller. Extremes
+created by such conditions are useful day timeframe reference points and
+indicate which way the market is trying to go. Unfortunately, these openings
+are not nearly as common as the Open-Rejection-Reverse and the Open-
+Auction, which lack clear-cut conviction. These ﬁnal two types of openings
+are, however, equally important to day timeframe strategy.
+Open-Rejection-Reverse The Open-Rejection-Reverse is characterized by a
+market that opens, trades in one direction, and then meets opposite activity
+strong enough to reverse price and return it back through the opening range.
+The initial extreme is established when buying or selling in one direction dies
+out, the auction stalls, and opposite activity begins to auction price in the
+other direction. An Open-Rejection-Reverse type of open is less convinced
+of its direction when compared to the Open-Drive and Open-Test-Drive.
+Because of the lower level of directional conviction, initial extremes
+generally hold less than half of the time. This is not to say that opposite
+activity strong enough to return price back through the opening is
+insigniﬁcant. However, in terms of gauging the strength of an extreme
+and assessing the day type that will develop, the early entry of the other
+timeframe in the Open-Drive is stronger than the late entry of the Open-
+Rejection-Reverse. Figure 4.3 illustrates the Open-Rejection-Reverse.
+In this example, the Swiss franc opened below the previous day ’sv a l u e
+area, traded lower, and eventually found responsive buyers below .6630.
+Buyers returned the price up and through the opening range in Z period.
+Such activity provided the trader with three important pieces of
+information:
+1. Lower directional conviction indicates that this will be a two-sided
+trading day, balancing between the other timeframe buyer and seller.
+The probability of a Trend day is low.
+2. A Normal or Normal Variation type of day should be expected.
+3. Since the Y-period initial extreme has a relatively low chance of holding,
+there is a strong possibility that the market will return to retest the
+opening range.
+The key to trading an Open-Rejection-Reverse type of day is patience.A s
+is shown by early trade in Figure 4.3, shortly after the Rejection-Reverse the
+Swiss franc quickly auctioned higher. This is often the case following Open-
+Rejection-Reverse type of activity.
+68
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:1 Page 69
+Through C period the market appeared strong and well on its way to a big
+move to the upside. Less experienced traders often get so caught up in the
+swift price movement that they jump on board, thinking that a prime buying
+opportunity might be slipping away. It is important to remember, however,
+that Open-Rejection-Reverse activity conveys a much lower level of
+conviction. Understanding this lack of conviction, combined with the
+patience and discipline to wait for the market to rotate back to you,
+will come through experience.
+Open-Auction At ﬁrst glance, Open-Auction activity reﬂects a market with
+no apparent conviction at all. The market appears to open and randomly
+auction above and below the opening range. In reality, the conviction
+FIGURE 4.3 Open-Rejection-Reverse in the Swiss Franc, August 29, 1987
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+69COMPETENT
+
+3GC04 05/16/2013 15:16:1 Page 70
+reﬂected by an Open-Auction largely depends on where the market opens
+relative to the previous day. An Open-Auction open that occurs inside the
+previous day ’s range conveys a different opinion regarding potential day
+timeframe development than an Open-Auction that occurs outside the
+range. In general, if a market opens and auctions within the previous day ’s
+value area and range, then a nonconvict ional day will usua lly develop. If,
+however, a market opens outside the previous day ’s range and then
+auctions around the open, the conditions are markedly different. Here, the
+market has opened out-of-balance . In this case, while early Open-Auction
+structure may suggest nonconviction, t h ef a c tt h a tt h em a r k e ti so u to fb a l a n c e
+means that there is good potential for a d ramatic price move in either direction .
+This type of Open-Auction activity often gives rise to Double Distribution
+Trend days. We follow with a discuss ion on both types of Open-Auction
+activity.
+Open-Auction in Range If a market opens within the region of the
+previous day ’s range and auctions, market sentiment has probably not
+changed. Initial extremes formed by Open-Auction activity are not estab-
+lished by aggressive other timeframe activity. Rather, the market auctions in
+one direction until activity slows, then auctions in the other direction.
+The other timeframe is not present with any large degree of con ﬁdence.
+Figure 4.4 illustrates Open-Auction in range activity.
+An Open-Auction in range generally sets the stage for a Nontrend,
+Normal, or Neutral type of day. The low market conviction suggests that
+any extreme established early on has a low probability of holding throughout
+the day. Referring to the Treasury bond market for June 30th in Figure 4.4,
+after opening within June 29th’s value area, price auctioned above and below
+the open with ease in B and C periods. Such seemingly random trade
+indicated that the bond market was in balance and that its participants held
+little directional conviction. Without this knowledge, however, a trader
+could have been fooled into selling with the C period selling range extension,
+thinking it meant that strong other timeframe sellers were present. The
+Open-Auction within range made it clear early on that a big day would
+be unlikely.
+Open-Auction in range strategy is straightforward. Patiently wait for the
+market to establish its extremes and perceived value area, and then look to
+trade the value area extremes. If a good trading opportunity does not
+develop and a Nontrend type of day occurs, it is often wise to simply stand
+aside and wait for new activity.
+70
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:1 Page 71
+Open-Auction out of Range When a market opens outside of the previous
+day’s range and then auctions around the open, one ’s ﬁrst impression is
+that there is no directional conviction present. In reality, the mere fact that
+FIGURE 4.4 Open-Auction (inRange) in September Treasury Bonds,June 29 and 30, 1988
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+71COMPETENT
+
+3GC04 05/16/2013 15:16:2 Page 72
+FIGURE 4.5 Open-Auction (Out of Range) in June Treasury Bonds, March 21 and 22,
+1988
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+72
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:3 Page 73
+the opening is beyond the previous day ’s range suggests that new other
+timeframe activity has caused price to seek a higher or lower level.
+Given that the market has opened out of balance, there is a greater chance
+that directional conviction will develop than if the market had opened and
+auctioned within the range. On March 22 in Figure 4.5, for example,
+the Treasury bond market opens and auctions substantially above the
+value area and range for the previous day. In comparison to the Open-
+Auction in range example in Figure 4.4, the activity up to the ﬁrst three
+time periods in Figure 4.5 (up to the point of range extension) appears
+very similar.
+However, it is evident in the two examples that an Open-Auction outside
+of range has the potential to be a big day, while an Open-Auction within
+value usually lacks conviction. This is evidenced in the fact that March 22
+developed into a Selling Trend day, while June 30 resulted in a narrow
+Normal Variation day. This concept is discussed at further length in the next
+section of this chapter.
+Summary The labels we have given the four types of openings are designed
+only to make them easier to learn and remember. In reality, two openings
+will seldom look alike, and textbook examples are rare. What is important
+about the market ’s open is the notion that it is possible to evaluate market
+directional conviction very early in the trading session.
+March 30—Figure 4.4 March 22 —Figure 4.5
+AB
+AB B
+AB AB
+AB ABC
+AB OBC
+OBC ABC
+BC ABC
+BC AC
+BC AC
+CC
+CC
+CC
+O designates the opening.
+73COMPETENT
+
+3GC04 05/16/2013 15:16:3 Page 74
+The analysis of the day ’s open should not be used in isolation, but as an
+integral part of understanding the big picture that gradually emerges as you
+learn and develop experience using the Market Proﬁ le. As a refresher,
+Figure 4.6 is a summary of the four types of opening activity.
+& Opening’s Relationship to Previous
+Day—Estimating Daily Range Potential
+In the large majority of cases, activity during any given day has direct and
+measurable implications on the following day. It is only on the relatively
+rare occasion when a market moves extremely out of balance that there is
+no correlation between two consecutive days. Understanding these
+FIGURE 4.6 Opening Type Summary. O designates the open.
+74
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:4 Page 75
+implications enables a trader to more successfully visualize developing
+market activity.
+The simple fact of whether a new day opens within or outside of the
+previous day’s range helps a trader gauge two key day timeframe elements:
+(1) trade risk and opportunity, and (2) estimating, or visualizing, the day ’s
+potential range development. The salient concept here is market balance.
+The relationship of the open to the previous day ’s value area and range gives
+valuable clues to the market ’s state of balance and what kind of risk/
+opportunity relationship to expect on a given trading day. In short, the
+greatest risk and opportunity arise when a market opens outside of the
+previous day’s range. This indicates that the market is out of balance. When
+a market opens out of balance, the potential for a dynamic move in either
+direction is high. Conversely, a market that opens and is accepted (auctions
+for at least one hour) within the previous day ’s value area embodies lower
+risk, but also less opportunity. The acceptance of price within the previous
+day’s value area indicates balance, and therefore reduces the potential for a
+dynamic move.
+We will discuss three different opening/previous day relationships,
+highlighting the potential trade risk, opportunity, and range development
+for each. The three relationships are:
+1. Open within previous day ’s value area.
+—Acceptance/Rejection
+2. Open outside previous day ’s value, but within range.
+—Acceptance/Rejection
+3. Open outside previous day ’s range.
+—Acceptance/Rejection
+& Open within Value—Acceptance
+When a market opens within value and is accepted (overlapping TPOs
+signify value, or acceptance), this generally indicates that the market is in
+balance and that market sentiment has not changed dramatically from the
+previous day. Trade risk and opportunity are both relatively low. The day ’s
+range usually will be contained within the previous day ’s range or overlap
+one of the previous day’s extremes slightly to one side. It is a trader ’s dream
+to know ahead of time what the day ’s range will be. When a market opens
+and builds value within the previous day ’s value area, it is possible —very
+early on—to make a rough estimate of the developing day’s range potential.
+75COMPETENT
+
+3GC04 05/16/2013 15:16:4 Page 76
+As mentioned before, the mere fact that a market opens and auctions
+within value indicates market sentiment has not changed signi ﬁcantly. Thus,
+generally, the developing range will rarely exceed the length of the previous
+day’s range. If you are con ﬁdent that one of the day ’s extremes will hold, to
+estimate the day’s range potential you simply superimpose the length of the
+previous day ’s range from that extreme. For example, suppose that after
+several time periods on a day that opened within value, a buying tail supports
+the lower extreme and appears secure. The tail indicates other timeframe
+buyer presence and will probably hold throughout the day, thus forming the
+bottom of the day ’s Proﬁle. If the previous day ’s range was 15 ticks, count
+up 15 ticks from the bottom of the tail to ﬁnd an approximate limit for the
+day’s high. While this is by no means a foolproof rule, it does provide a
+consistent approximation and contributes to the visualization needed to
+successfully trade in the day timeframe.
+Before we proceed to an actual example, let us ﬁrst present a few
+guidelines for estimating range potential:
+1. Determine the opening ’s relationship to the previous day ’s value and
+range.
+2. If an estimate is possible (acceptance in range), identify the initial
+extreme that has the greatest potential to hold. Then superimpose
+the length of the previous day ’s range to arrive at an estimate.
+3. Allow roughly 10 percent in either direction, recognizing that this is just
+an estimate, not a prediction.
+4. As the day develops, early extremes are erased or con ﬁrmed and buyer
+or seller directional conviction becomes more evident, adjust the estimate
+if necessary.
+Figure 4.7 illustrates range estimation for markets that open and auction
+within the previous day ’s value area. The vertical line denoted by Point A
+represents a completed day ’s range, with the black bar in the middle
+designating the value area. On the following day, the market opens and
+auctions inside the previous day ’s value area, as is evidenced by the auction
+rotations back and forth through the open. (The arrows at Point B represent
+auction rotations, not necessarily half-hour time periods. The market may
+rotate several times in any given time period.) What is most important is that
+the market is indeed establishing acceptance within the previous day ’s range
+and value area through time. This indicates that conditions have not changed
+signiﬁcantly from the previous day, and the market will probably demonstrate
+similar range development (not necessarily the same high and low).
+76
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:4 Page 77
+Point C in Figure 4.7 denotes the initial estimation of the day ’sp o t e n t i a l
+range. If the extreme left behind after the ﬁrst auction down eventually
+forms an A period selling tail, it has the potential to be the day ’sh i g h .I f
+this is the case, the range is estimated to be the length indicated by the
+dotted line at Point C. The range potential is determined by super-
+imposing the length of the previous day ’s range downward, starting from
+the top of the selling tail. These earl y estimates, however, should be used
+only as a general guideline and must be monitored carefully for change.
+For example, as the day progresses in Figure 4.7, if the market auctions back
+up above the selling tail, a new range must be calculated. The probe to the
+upside in C period (denoted by Point D) creates the need to reestimate the
+range, for it extends above the initial high and leaves behind a B period buying
+tail on the low. Given the new extreme created by the up auction in C period,
+the new estimate would be about the length of the dotted line represented by
+Point E.
+FIGURE 4.7 Open within Value —Acceptance. O designates the open. 77COMPETENT
+
+3GC04 05/16/2013 15:16:5 Page 78
+L e tu sn o wl o o ka tar e a lm a r k e te x a m p l e .F i g u r e4 . 8s h o w sS & P
+activity on September 23, 1988. The market opened within value, which
+suggested that conditions for the S&P had not changed overnight.
+However, immediately following the open in B period, price “drove
+out” of value to the downside, indicat ing a potential change in market
+sentiment. If early seller convictio n had been genuine, t he selling auction
+should have continued below the previous day ’s value area, and ultimately
+the previous day ’s low. However, other timeframe sellers did not
+successfully challenge the low of the 22nd, an important day timeframe
+reference point. In fact, in C period, the S&P market rotated back up into
+the value area and above the open, thus negating the apparent con ﬁdence
+FIGURE 4.8 Open within Value —Acceptance in the December S&P 500, September
+22 and 23, 1988. O designates the open.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+78
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:5 Page 79
+that was re ﬂected by the early Open-Drive selling activity. The fact that
+the market was spending time auctioning within the region of the previous
+day’s value area (building multiple TPO prints) indicated that market
+sentiment had not changed and that, at best, overlapping value would
+develop. Moreover, based on the information generated through C period,
+it was unlikely that the day ’s trade would bring signi ﬁcant movement in
+either direction. For, while the seller was unable to sustain the opening
+drive, the buyer did not have the con ﬁdence of knowing what was below
+the 22nd ’sl o w s .
+Having already visualized the eventual overlapping value, and given the
+development of a B period buying tail, the trading opportunities in day
+timeframe longs should be visible. The rejection of the B period selling
+probe indicated the probable formation of a day timeframe low at 270.30.
+By adding the length of the 22nd ’s range (285 points) to the B period lower
+extreme, it was possible to estimate that the high on the 23rd would be in
+the area of 273.15. In this case, the range estimate proved to be exact (not a
+common occurrence). Longs placed during the slowing of price in D, E, and
+F periods had good potential to be successful trades.
+Rejection (Breakout)
+When a market opens within the previous day ’s value area and drives
+out during the ﬁrst half hour of trade (does not build double TPOs to
+signify acceptance within value), the market could be breaking out of
+balance. If the early breakout drives price completely beyond the limits
+of the previous day ’s range, then both risk and opportunity are high and
+range estimation is unlimited in the direction of the initiative drive
+(Figure 4.9).
+A market that opens and is accepted within the previous day ’s value area
+is like a rubber ball bouncing along a level sidewalk. As long as the surface
+remains ﬂat (or the market continues to open in balance) the ball will
+rebound off the pavement much like it did during the previous bounce. In
+contrast, if the sidewalk is cracked and broken (not “balanced”), it is
+impossible to determine how far or in which direction the ball will bounce
+(Figure 4.10). Similarly, if the market opens out of balance, it is dif ﬁcult to
+tell which way the market will auction and with what force it will move.
+Over the next several pages we brie ﬂy discuss the remaining opening/
+previous day relationships and the potential range development for each.
+79COMPETENT
+
+3GC04 05/16/2013 15:16:6 Page 80
+The guidelines introduced earlier for estimating range potential apply to
+these discussions as well.
+& Open outside of Value but within
+Range—Acceptance
+A market that opens outside of the previous day ’s value area but within
+range is not as balanced as an open within value, but the market is still
+bouncing on ﬂat pavement. It is as if the ball simply bounced over a curb
+to land in the street. The ball will bounce about the same net distance,
+but the height will be reduced by the distance from the sidewalk to the
+street (Figure 4.11). Similarly, a day that opens within range but outside
+of value will generally produce a range that is similar to the previous
+day, but overlapping to one side. The risk on this type of day is slightly
+FIGURE 4.9 Open within Value —Rejection
+80
+MIND OVER MARKETS
+
+
+
+3GC04 05/16/2013 15:16:7 Page 82
+greater than the previous open relationship, but the opportunity is
+greater as well. Openings outside of value but within range indicate a
+market slightly out of balance and usually result in value that overlaps to
+one side.
+The method for range estimation used for Openings within Value applies
+equally well here. The resulting range development will usually extend
+beyond the previous day’s high or low, for the market opens closer to one of
+the previous day ’s extremes.
+FIGURE 4.11 Open outside of Value but within Range —Acceptance, Ball off Curb
+82
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:7 Page 83
+Rejection (Breakout)
+On this type of day, the market opens above or below the previous day ’s
+value area but still within the previous day ’s range. If the market
+subsequently breaks out beyond the extremes of the previous day’ s range,
+then the market is coming out of balance and range potential is unlimited in
+the direction of the breakout (Figure 4.12).
+FIGURE 4.12 Open outside of Value but within Range —Rejection
+83COMPETENT
+
+3GC04 05/16/2013 15:16:8 Page 84
+& Open outside of Range —Acceptance
+When a market opens outside of the previous day ’s range and is accepted,
+conditions have changed and the market is out of balance. At this point, one
+of two scenarios is possible: (1) the market will continue to drive in the
+direction of the breakout; or (2) the market will begin to auction back and
+forth at the new price levels (Figure 4.13 illustrates these two relationships).
+FIGURE 4.13 Open outside of Range —Acceptance
+84
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:9 Page 85
+In both cases, as long as price does not return to the previous day ’s range,
+the market has accepted the breakout.
+The greatest imbalance occurs in the ﬁrst scenario, when a market opens
+beyond the previous day ’s range and continues in the direction of the
+breakout (Figure 4.13). The movement away from value is initiative and the
+other timeframe often moves price with great speed and conviction. Range
+potential is unlimited in the direction of the breakout, and a Trend day is
+usually the result.
+This type of open offers the greatest potential to the trader who recognizes
+the opportunity early and positions him or herself with the breakout.
+However, it also poses the greatest risk to the trader who attempts to trade
+against the driving initiative auction.
+A market out of balance is like a ball that ricochets off a piece of jagged
+concrete—there is no way to estimate how far it will bounce. Potential
+range development is unlimited and risk is extremely high for the trader who
+is positioned the wrong way. Accompanying increased risk, however, is also
+the potential for greater opportunity. An open outside of range offers the
+potential for a highly successful and proﬁ table trade if market direction is
+detected early.
+Rejection
+When a market opens beyond the previous day ’s range and is rejected back
+into the range , the potential for a dynamic price move in the direction
+opposite to the opening breakout is set into motion. A typical example
+would be a market that opens too far above the previous day ’s high, fails to
+follow through, and is quickly corrected by responsive sellers who return
+price to previously accepted value. The day ’s range potential is still
+unlimited, for the market opened out of balance and could move signiﬁcantly
+in the opposite direction. Figure 4.14 illustrates the range estimation for a
+market whose opening breakout is rejected.
+Summary
+Simply keeping track of where the market opens in relation to the previous
+day’s range and value area is valuable market-generated information. A
+market that opens within value is generally in balance and awaiting new
+information. A market that opens outside of value is out of balance, and
+carries with it greater opportunity and risk. By synthesizing the opening ’s
+85COMPETENT
+
+3GC04 05/16/2013 15:16:9 Page 86
+relationship to the previous day with other market-generated elements, such
+as the opening type and initiative/responsive activity, it is possible to trade
+with a more objective understanding of the big picture.
+While writing this segment of the book, a day developed in the market
+that exhibited many of the opening/value relationships we have just
+covered. April 13, 1989, will serve as a review and summation of the
+concepts introduced in this section.
+& April 13,1989
+Before the market opened on Thursday, April 13, traders knew that the
+Retail Sales number would be announced at 7:30. In addition, ﬁve major
+ﬁg u r e sw e r et ob er e l e a s e do nt h ef ollowing day: Merchandise Trade,
+Producer Price Index, Business Inventories, Capacity Utilization, and
+Industrial Production. And, as usua l, a variety of predictions and
+contradicting speculations arose from all sides of the market. The anxiety
+FIGURE 4.14 Open outside of Range —Rejection
+86
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:9 Page 87
+among market participants was understandably high. To further compli-
+cate matters, Switzerland unexpectedly raised its interest rates soon after
+the foreign currency futures opened on the International Monetary Market
+(IMM). With all these external elements playing havoc in the market, it
+was dif ﬁcult to remain calm and objective. However, traders with a ﬁrm
+understanding of the dynamics of opening/value relationships saw many
+good trading opportunities unfold on April 13. The following discussion
+focuses on the development of six markets: crude oil, S&P 500, gold,
+Japanese yen, soybeans, and Treasury bonds.
+Crude Oil
+In Figure 4.15, crude oil opened subs tantially above the previous day ’s
+high. Any such opening that is clearly above or below the previous day’ s
+range is known as a gap. A gap is the result of initiative other timeframe
+activity and indicates that the market is out of balance. In this example,
+however, the other timeframe buyer who caused the gap higher opening
+was unable to take control and continue the buying auction. In addition,
+the development of a narrow initial balance (Point A in Figure 4.15)
+alerted traders to the potential for a Double Distribution Trend day in
+either direction.
+Given that crude oil was out of balance and carried the potential for a
+Double Distribution Trend day, traders should have been ready to enter
+trades with range extension on either side of the initial balance. Buying
+range extension would signal a potentially big day to the upside. Selling
+range extension would indicate that the market had opened too far out of
+balance and that responsive sellers had entered to return price to value. The
+day’s range potential was unlimited in both directions because of the open
+out of balance.
+Responsive sellers did, in fact, enter and extend the range down. Traders
+placing shorts with the selling range extension were well positioned to take
+advantage of a dynamic downside move that ultimately retraced the previous
+day’s range and closed on its lows.
+S&P 500
+In Figure 4.16, the S&P gapped open below the 12th ’s range (out of
+balance), indicating the potential for a big move to the downside or an
+“outside day” if price should return up to trade through the gap and retrace
+87COMPETENT
+
+3GC04 05/16/2013 15:16:9 Page 88
+FIGURE 4.15 Crude Oil, April 12 and 13, 1989
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+88
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:10 Page 89
+FIGURE 4.16 June S&P 500, April 12 and 13, 1989
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+89COMPETENT
+
+3GC04 05/16/2013 15:16:10 Page 90
+the previous day ’s range. In either case, the potential range development
+could be very large. After C and D periods failed to trade back into the
+previous day’s range, it became evident that the market was indeed out of
+balance. The day ’s range expectations became unlimited to the downside,
+and optimal trade location could have been gained in the auction rotations of
+E, F, and G periods before the market broke swiftly in what resulted in a
+Double Distribution Selling Trend day.
+The previous four days in the S&P had recorded successively higher
+highs. On the 13th, many traders had this fact so ﬁr m l yi m p l a n t e di nt h e i r
+minds that they responded emotionally to the price break, thinking it was a
+prime opportunity to buy a strong market below value. Over weighting or
+focusing on just one or two facts can lead to tunnel vision and inhibit one ’s
+ability to see the bigger, developing picture. On the other hand, traders
+who understood day timeframe structure could have recognized the
+imbalance indicated by the opening out of range and entered the short
+side of the market.
+Gold
+Gold on the 13th provided an excellent example of the value of range
+estimation. In Figure 4.17, the market opened and drove out of the previous
+day’s value area and range, suggesting a potentially big day on the upside.
+However, in Z period gold auctioned back down to build double TPO prints
+in the 12th’ s value area, thus establishing value and limiting the day ’s
+expectations. When Z period was unable to extend below the open, thus
+conﬁrming the Open-Drive structure and Y period buying tail, it was
+possible to estimate the range for the 13th by adding the length of the 12th ’s
+range to the Y period low. The range potential for the 13th, then, was
+roughly 392.60 to 397.20, give or take 10 percent. Using this range, longs
+placed in the Z period pull-back could have been successfully exited near the
+day’s highs.
+The area around 393.00 in the gold market had been a support level in the
+past, and many traders were waiting for a breakout. The Open-Drive
+activity and quick buying auctions in Z and A periods might have suggested
+that a big move to the upside was developing, leading many traders to buy
+all the way up the range. However, traders who recognized that the day ’s
+range potential was limited due to acceptance within the 12th ’s value area
+could have curbed any high expectations and identiﬁ ed areas providing
+good trade location.
+90
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:11 Page 91
+FIGURE 4.17 June Gold, April 12 and 13, 1989
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+91COMPETENT
+
+3GC04 05/16/2013 15:16:11 Page 92
+Japanese Yen
+The activity in the Japanese yen on the 13th displays the signi ﬁcance of
+acceptance (or nonacceptance) within the previous day ’s range and value
+area. In Figure 4.18 the yen opened and auctioned just outside of the range of
+the 12th. In Z period, a selling auction into the previous day ’s range was
+ﬂatly rejected, forming a buying tail. Despite the Z period price probe
+down, the base (initial balance) for the 13th remained relatively narrow.
+This fact, combined with the open out of value and the rejected attempt to
+auction down into the previous day ’s range, conﬁrmed that the yen was out
+of balance and that buyers were in control. Because value was not established
+in the 12th ’s range (except for one tick), the expectations for the day were
+unlimited to the upside. Longs placed after the Z period rejection or with the
+A period range extension resulted in excellent day timeframe trade location.
+Soybeans
+In soybeans on the 13th, the market opened in balance, immediately alerting
+the trader that sentiment had not changed signi ﬁcantly from the 12th.
+Figure 4.19 shows that in D period, soybeans were unable to auction price
+above the previous day ’s highs and subsequently returned down to trade
+through the open in E period. However, without the conﬁdence provided by
+knowing what was beyond the 12th’s highs, sellers could not be expected to
+auction price signi ﬁcantly lower. By superimposing the length of the 12th ’s
+range from the top of the D period selling tail, it was possible to estimate
+the developing range to be from roughly 723 1/2 to 729 1/2. Traders acting
+without this knowledge might have sold with the initiative range extensions
+in G and H periods. Shorts placed at these levels resulted in poor day
+timeframe trade location (near the day’s lows), as was indicated early by the
+range estimate.
+Treasury Bonds
+Treasury bonds opened in range and were accepted within the previous day’s
+value area in Z period (Figure 4.20). While just two ticks of double TPO
+prints within the 12th ’s value area might seem insigniﬁ cant because of the
+narrow range on the 12th, two ticks actually accounted for a third of the
+value area. This day developed into a trading day with no real conviction.
+Due to the open within value, it was apparent early on that this day would be
+92
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:11 Page 93
+FIGURE 4.18 June Japanese Yen, April 12 and 13, 1989
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+93COMPETENT
+
+3GC04 05/16/2013 15:16:12 Page 94
+FIGURE 4.19 May Soybeans, April 12 and 13, 1989
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+94
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:13 Page 95
+similar to the 12th —a day in which it would have been best to stand aside
+and wait for directional conviction to develop.
+Summary
+We have now completed our discussion of the market ’s open: from the
+opening call to the actual open and its relationship to the previous day. As we
+proceed farther into the day, remember to consider each new piece of
+learning in relation to the whole. The big picture continues to unfold and
+more of the fogged window is becoming clear as you move closer to
+becoming a competent trader.
+FIGURE 4.20 June Treasury Bonds, April 12 and 13, 1989
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+95COMPETENT
+
+3GC04 05/16/2013 15:16:13 Page 96
+& Day Timeframe Auction Rotations
+Based on information we have covered thus far, let us review the process a
+trader might go through in developing his or her day timeframe strategy.
+The ﬁrst signs of underlying market sentiment are formed during the
+succession of opening calls, which alerts the trader to possible directional
+conviction before the markets opens. He or she then monitors the conviction
+demonstrated by the opening, as well as the opening ’s relationship to the
+previous day’s value area and range. At this point, which is generally within
+the ﬁrst hour of trade, the trader should have a good feel for the con ﬁdence
+behind the market’s initial activity and the likelihood of its continuation. The
+next step in the day ’s analysis develops as the market ’s auction rotations
+reveal other timeframe activity and control.
+Think of the marketplace as a game in which the other timeframe buyer
+and seller are vying for control. In the simplest sense, when the buyer is in
+control, prices tend to rise. When the se ller is in control, prices generally
+fall, like a vertical tug-of-war. Whe n only one participant (usually either
+the other timeframe buyer or seller) is in control, the market is referred to
+as a one-timeframe market. A one-timeframe market is characteristic of a
+Trend day. Interestingly, a Nontrend day is also a one-timeframe market.
+During a Nontrend day, control is also in the hands of just one participant —
+the local.
+If neither party is in complete control, price ﬂuctuates up and down as
+one side pulls and tires, then the other, and so on. When both the other
+timeframe and the day timeframe participants are sharing control, the
+market is in a two-timeframe mode . Two-timeframe market conditions are
+common during Normal, Normal Variation, or Neutral days. During a
+two-timeframe market, the trader must exercise greater patience, for
+more time is required before other timeframe control becomes evident (if
+at all).
+Consistent off- ﬂoor trading results are most often achieved by trading
+with the control of the other timeframe participant. Obviously, this requires
+that one be able to determine who (if anyone) is in control, and second, when
+that control may be wavering or reversing altogether. Monitoring the
+development of the day ’s half-hour auction rotations helps identify which
+participant is in control of price at a given moment in time. Before
+examining how day timeframe auction rotations help discern other time-
+frame control, let us ﬁrst discuss the two basic forms of other timeframe
+market control in greater detail.
+96
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:13 Page 97
+Two-Timeframe Markets
+In a two-timeframe market, either the other timeframe buyer or seller (or
+both) share control with the day timeframe participant. Price rotates up and
+down without clear directional conviction, like a balanced tug-of-war.
+The resulting activity is similar to the formation of a day timeframe bracket.
+The Proﬁ le graphic in Figure 4.21 provides a good example of two-
+timeframe activity.
+During two-timeframe market conditions, examination of the individual
+half-hour auctions (each time period viewed separately) does not generally
+reveal a dominance by either party. Notice from Figure 4.21 how successive
+time periods tend to rotate upon each other and fail to generate sustained
+price movement (B overlaps A on the low side, D overlaps C on the high
+side, etc.). Neither other timeframe participant is in control .
+One-Timeframe Markets
+In contrast, occasionally one participant gains the upper hand, causing price
+to auction (or trend) in one direction for a sustained period of time. The
+market is controlled almost entirely by either the other timeframe buyer or
+other timeframe seller. Such unilateral control is referred to as a one-
+timeframe market (a day timeframe trending market). A one-timeframe
+market is like an uneven tug-of-war in which one side is clearly stronger and
+steadily gains ground. The thin, elongated Trend day Pro ﬁle, shown in
+Figure 4.22, is a good example of a one-timeframe market.
+Trend days signify a high level of other timeframe conviction and are
+characterized by range extension occurring in one direction during several
+time periods. Referring to Figure 4.22, notice that the downward rotations
+(Z, C, D, F, G, H, and I) are generally stronger than the rotations up (A, B,
+and E). One-timeframe seller control is evidenced by the inability of the
+buyer to successfully rotate price upward beyond the previous time period ’s
+auction high during two or more successive time periods. Successively lower
+rotations translate into repeated selling range extension.
+& Using Auction Rotations to Evaluate Other
+Timeframe Control
+Determining which other timeframe participant is in control within the half-
+hour auctions, once again, falls into the two familiar categories: market
+97COMPETENT
+
+
+
+3GC04 05/16/2013 15:16:14 Page 99
+structure and market time. Both play an important role in understanding and
+evaluating other timeframe control.
+Structure
+In the Advanced Beginner chapter, we discussed how to monitor other
+timeframe control using structural features such as the TPO count, tails,
+FIGURE 4.22 A One-Timeframe Market
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+99COMPETENT
+
+3GC04 05/16/2013 15:16:15 Page 100
+range extension, and initiative and responsive activity. In this section we take
+a closer look at evaluating other timeframe control through the market ’s
+half-hour auctions and their offspring—tails and range extension. Our goal is
+not to simply identify control, but also to determine when it may be
+changing intraday. This concept, called timeframe transition, will be illustrated
+following a brief discussion of time.
+Half-Hour Auctions
+By now, it should be clear that the half-hour auctions provide a vivid picture
+of the market ’s composure at any point in time. The half-hour auctions are
+illustrated in Figure 4.22.
+Not only does the relationship of one auction (time period) to another
+reﬂect the ongoing status of control, but the auction is often one of the ﬁrst
+structural features to signal when control may be shifting. Subtle changes
+occurring within the auctions are often the precursor to dramatic changes
+that do not appear until much later in the form of tails and range extension.
+As we noted earlier, if you wait to enter a trade until after the market
+commits itself, you generally will not gain the favorable trade location that is
+so important to making objective, rational trading decisions. Tails and range
+extension are strong indicators, but if you rely solely on them to judge
+timeframe transition, you will often be too late, for they are by-products of the
+market’s auctions . Later, in the section entitled “Identifying Timeframe
+Transition,” we detail one approach to evaluating subtle changes in the
+day timeframe auctions.
+Extremes
+The extremes, or tails, often provide the most obvious evidence of other
+timeframe control. Tails are created when the other timeframe buyer or
+seller enters the market aggressively when they feel that price is away from
+value. Generally, the longer the tail, the greater the conviction behind the
+move.
+In terms of other timeframe control, no tail on the extreme is also
+signiﬁcant. The absence of aggressive other timeframe activity on an extreme
+indicates a lack of buyer or seller conviction. In terms of practical trading
+applications, consider a rising market that shows no tail on the day’s low. Such
+a scenario suggests that it may be wise to take gains earlier than one might if a
+tail were present, for the market is subject to a possible reversal.
+100
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:15 Page 101
+Range Extension
+Range extension is another structural feature generated by the market ’s
+auctions that identiﬁes other timeframe control and helps gauge buyer/seller
+strength. Multiple-period range extension is the result of successively higher
+or lower auctions. The stronger the control, the more elongated the range
+extension. If the range is extended in multiple time periods to the upside, for
+instance, it is apparent that the market is trying to auction higher and the
+other timeframe buyer is exerting a relatively high degree of control. It is
+important to monitor this attempted direction for continuation to determine
+the success of the market ’s attempts to go that way. Like all structural
+features, range extension is most useful when taken into consideration with
+the rest of the big picture, such as the auction rotations and tails.
+Time
+The second and perhaps most important ingredient in evaluating timeframe
+control is time. As we have noted before, time is the market ’s regulator and
+is responsible for creating the structures we later identify and interpret.
+Simply stated, the less time a market spends trading at a particular price
+level, the lower its acceptance of those prices. If the market moves very
+quickly through a particular price region, then there is strong other
+timeframe presence at those prices that they will generally serve as
+support or resistance in the future. For example, a selling tail is the result
+of swift rejection by the other timeframe seller at prices perceived to be
+above value. The quicker the rejection, the stronger the other timeframe
+presence at that price level.
+Conversely, the more time spent at a particular price level, the greater
+the acceptance of that price. Greater time indicates that two-sided trade is
+occurring, and that both the other timeframe buyer and seller are probably
+active. It is important to note, however, that time can be a two-edged
+sword. If a market is not successful auctioning in one direction over time,
+control may reverse as the market seeks to facilitate trade in the opposite
+direction. If the market spends too much time at a given level, price will
+ultimately be rejected.
+The ability to identify the difference between enough time and too much time
+is the key to anticipating a change in control. Understanding and interpreting
+market activity according to time —instead of relying solely on structure—
+improves one ’s recognition and execution speed. Time provides the signal,
+structure provides the conﬁ rmation. An understanding of time allows the trader
+101COMPETENT
+
+3GC04 05/16/2013 15:16:15 Page 102
+to enter the market when control ﬁrst begins to change, rather than waiting
+until it is con ﬁrmed by structure.
+Time, however, is an intangible concept and is therefore very dif ﬁcult to
+learn through a derivative source. Not until you personally observe the effect
+of time in the marketplace and gain experience through trading will you
+come to realize and respect the overwhelming power of time.
+Identifying Timeframe Transition
+Most trading days do not develop into a pure one-timeframe or two-
+timeframe market, just as most tug-of-wars are neither perfectly balanced
+nor a total upset. Day timeframe development generally involves a degree of
+give and take —one side rallies for a substantial gain, then the opponent
+responds with greater effort in order to balance the contest, followed by
+another rally, and so on. In a tug-of-war, it is possible to anticipate a change
+in control by listening to the participants on either team psyching themselves
+up for a new attack.
+While varying noise levels on the exchange ﬂoor often signify change, it is
+not of much help to the off- ﬂoor trader. However, the Market Pro ﬁle is a
+conduit for listening to the ﬂoor. By observing the developing structure of the
+Proﬁle, it is possible to identify timeframe transitions as they occur. The off-
+ﬂoor trader might even have an advantage over the ﬂoor traders who are
+right there in the action and apparent chaos, for the Pro ﬁle reﬂects composite
+market activity. In a crowded pit, traders may have access to only a portion
+of the total activity.
+Although each day develops differently, there are a few general categories
+of timeframe transition that we can identify:
+1. No transition; either one-timeframe or two-timeframe all day.
+Example: A Trend day (one timeframe) or most Normal days (two
+timeframe).
+2. One-timeframe to two-timeframe trade.
+Example: A price probe beyond a known reference point (such as a
+previous day’s high or a weekly high, etc.) does not attract new activity,
+causing the market to return to two-timeframe trade.
+3. Two-timeframe to one-timeframe trade.
+Example: A market that is in a trading range near a known reference
+point that provides resistance or support, then price breaks through and a
+trend situation results.
+102
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:15 Page 103
+4. One-timeframe in one direction to one-timeframe in the opposite
+direction.
+Example: A Neutral day.
+Not only do structure and time help determine who is in control, but they
+are also useful in identifying when control may be shifting. To demonstrate
+the interplay between time and structure when evaluating timeframe
+transition, refer to Figure 4.23 as we walk through the activity occurring
+in the Swiss franc on October 12, 1987.
+& December Swiss Franc, October 12, 1987
+Activity on this day was characterized by early-morning one-timeframe
+buying, a midmorning transition to one-timeframe selling, followed by a late
+FIGURE 4.23 Timeframe Transition. Segmented Pro ﬁle in the Swiss Franc, October
+12, 1987.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+103COMPETENT
+
+3GC04 05/16/2013 15:16:16 Page 104
+return to one-timeframe buying. Using a running Proﬁ le helps traders
+visualize and monitor timeframe transition. A running Pro ﬁle separates the
+day into selected time periods, starting with evidence of a change in control.
+The following points of discussion use Figure 4.23 to illustrate the changes in
+control that developed in the Swiss franc on October 12.
+Y to E: One-Timeframe Buying
+One-timeframe buying control prevails during Y through E periods. Notice
+the successively higher (or equal) half-hour auction periods. Buyer control
+translated into buying range extension in A, B, and D periods. The lack of
+signiﬁcant downward rotation shows a conspicuous absence of the other
+timeframe seller.
+E: Time In E period, price slows. Buyers spent better than a full period
+near the high and were unable to extend the range further. Time, in this case
+too much time, provides the ﬁrst indication that control may be shifting.
+Y to F: Auction Test F period sees the seller enter and rotate price down
+below the E period .6710 auction low. This deliberate opposite rotation is
+viewed as a test of buyer control. Markets, being controlled by people, often
+behave like people. Within any trend, markets need to pause, re ﬂect on
+where they are, test in the opposite direction, and so on —all in an effort to
+determine if they have traveled too far, or have yet to probe farther.
+Temporary pauses amid strong price and value trends are a natural, logical
+part of the market auction process.
+The question to be answered in succeeding time periods is: Does this
+initial rotation against the one-timeframe activity re ﬂect a loss of buyer
+control, or is the buyer merely taking a breather?
+G: Transition Con ﬁrmation Double prints (two time period TPO prints)
+against a one-timeframe auction often con ﬁrm that the one-timeframe
+activity has ended. Double TPO prints indicate that the market has spent
+sufﬁcient time rotating in one direction to justify a potential timeframe
+transition.
+The FG double prints at .6702 —double prints below the .6710 E period
+low—suggest that buyers were not just resting, but had relinquished
+control. The transition, in this case, is either to two-timeframe trade or
+one-timeframe selling. It is too early to tell, structurally, which will result.
+104
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:16 Page 105
+Note, however, that even though timeframe control has apparently
+shifted, the seller was not aggressive enough to generate a selling tail on the
+high. The DE double TPO print on the day ’s high represents a high made by
+time, not aggressive opposite activity. This indicates a general lack of
+conviction on the part of the seller, and suggests that traders looking for an
+opportunity to sell this market should exercise caution.
+E to H: One-Timeframe Selling A running Pro ﬁle starting with E period
+(when the one-timeframe upward rotation ﬁrst slowed) indicates one-
+timeframe selling extending from E period to midway through H period.
+H: Auction Test In H period, buyers rotated price above the G period
+auction high, this time testing the seller ’s strength. The strong H period
+buying tail re ﬂects staunch rejection of lower prices, and stands as an
+indication of aggressive other timeframe buying.
+I: Transition Conﬁrmation Double HI prints at .6704 con ﬁrm yet another
+timeframe transition, this time from selling to buying.
+H-J: One-Timeframe Buying Following the double HI period prints,
+buyers tested and extended the range on the upside once again. Notice
+also that buyers had little difﬁculty extending the range beyond the .6716 DE
+previous high, an extreme established earlier by a nonconviction seller.
+Summary Two-timeframe trades did occur during the periods of transition
+(F and H periods); however, the speed of the transition indicates a virtual
+immediate transfer of control, rather than a tug-of-war scenario.
+& Auction Failures
+We have mentioned the term follow-through quite frequently —in our
+discussions of trends, breakouts, initiative activity, during the open, and so
+on. In fact, follow-through is essentially the answer to the question “How
+good of a job is the market doing in its attempts to auction in a certain
+direction?” Without follow-through to the upside during a bull trend, the
+market, in effect, fails to auction higher. Without follow-through in a golf
+swing, the golfer fails to successfully hit the ball. And without follow-
+through in a business negotiation, even the most promising deal will likely
+105COMPETENT
+
+3GC04 05/16/2013 15:16:16 Page 106
+fail. The point is that failure to follow through is just as signi ﬁcant as
+successful follow-through when monitoring market activity.
+When a market auctions above or below a known reference point, one of
+two scenarios will develop: (1) new initiative activity will fuel continuation
+beyond the reference point; or (2) the auction will fail to follow through.
+After an auction failure, price is often rejected in the opposite direction with
+speed and conviction. The magnitude of this movement depends on the
+signiﬁcance of the tested reference point. Known reference points exist in
+many forms: daily high/low, weekly high/low, monthly high/low, a break
+or rally point caused by an important news announcement, bracket top/
+bottom, and so forth. The greater the variety of other timeframe partic-
+ipants who are present at the tested reference point, the greater the potential
+magnitude of the auction failure. For example, if a selling auction fails to
+continue below a bracket low that has held for several months, day, swing,
+and other timeframe buyers will be brought into the market en masse, causing
+a high level of volatility. The resulting rejection of such a long-term bracket
+extreme could trigger a substantial rally and have a signi ﬁcant impact on the
+direction of the long-term auction.
+Let us consider this example in greater detail. When price nears a bracket
+bottom, many traders wait to see if the previous support level will hold before
+entering the market. If the market should fail to breakout below the bracket
+bottom, these traders often respond quickly, causing the market to rally.
+Conversely, if price auctions through the bracket low and is accepted, the same
+traders may enter the market on the sell side, driving price lower, and adding
+fuel to a strong initiative selling auction. Such long-term auction failures are as
+important to the day trader as they are to the long-term participant. If a day
+trader is aware of long-term support levels and reference points, he or she is
+better prepared to capitalize on (or protect him or herself from) the dramatic
+day timeframe price movement common during a long-term auction failure. In
+fact, the longer the timeframe that the failure represents, the greater the proﬁt
+potential (and risk) that is often present in the market.
+Figure 4.24 illustrates a long-term auction failure in soybeans. On April
+3, 1989, soybeans recorded a new long-term low at 708. The soybean
+market then came into balance, as is evidenced by the four consecutive days
+of overlapping value that followed. Figure 4.25, on April 10th, shows the
+activity that occurred shortly thereafter. Soybeans opened in balance at
+7101/2, then quickly drove below the low created on the 3rd (708).
+However, the selling auction failed to generate new selling. Two events
+generally happen after such a signi ﬁcant failure: (1) the participants who
+106
+MIND OVER MARKETS
+
+
+
+3GC04 05/16/2013 15:16:23 Page 108
+FIGURE 4.25 Auction Failure Occurring in May Soybeans, April 7 to 11, 1989. O
+designates the open.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+108
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:24 Page 109
+auctioned price lower (generally the short timeframe or local) cover their
+shorts and reverse their position; and (2) other traders become aware of the
+lack of selling below a known reference point and enter the market with
+conﬁdence (the opposite applies to a probe above a signi ﬁcant reference
+point). On April 10, after the auction below the balance area lows stalled,
+buyers responded and drove the soybean market higher. The result was a
+Double Distribution Buying Trend day. Traders who monitored the balance-
+area lows and the long-term reference point at 708 could have used the
+auction failure to secure excellent day timeframe trade location.
+Auction failures at shorter timefr ame reference points are generally
+more subtle and result in smaller price movements when compared to
+auction failures at longer timeframe reference points. However, the price
+rejection that follows a short-term a uction failure can still be swift and
+substantial relative to normal day time frame structure. Figure 4.26 shows a
+FIGURE 4.26 Day Timeframe Auction Failure Occurring in September Treasury
+Bonds, May 15 and 16, 1989
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+109COMPETENT
+
+3GC04 05/16/2013 15:16:25 Page 110
+typical day timeframe auction failure occurring in the Treasury bond
+market. On May 16, 1989, bonds auctioned below the previous day ’sl o w
+(90.22) in Y period, but failed to follow through to the downside. The
+market auctioned lower looking for more selling business, but there were
+no sell stops or new activity to susta in the downward price movement.
+Armed with the knowledge that there was no new selling below the short-
+term lows, bonds traded higher for the remainder of the day and eventually
+closed on the highs.
+Placing a trade after an auction failure is an incredibly challenging task. In
+the previous example, the most recent Treasury bond activity had been
+down, and the crowd was selling. When price slowed, indicating potential
+failure, it was not easy to enter the market as a responsive buyer. Again, the
+best trades often ﬂy in the face of the most recent market activity.
+Excess
+To achieve its primary goal of trade facilitation, the market auctions lower to
+ﬁnd buyers and higher to attract sellers. Ideally, the market ﬁnds a value
+range where both the other timeframe buyer and seller perceive price to be
+fair so that two-sided trade can take place. However, the market is effective,
+not efﬁ cient.1 Consequently, in its attempt to generate trade with all
+participants, the market occasionally creates excess by auctioning too far in a
+given direction.
+Suppose that a local baker produces 1,000 loaves of bread daily, which he
+sells for 50 cents each. Business is good at this price, and he consistently sells
+every loaf he bakes. Because the demand for his homemade bread seems to
+have been on the rise, one morning the baker raises his price to 55 cents a
+loaf and still sells every one. Pleased with the results, he decides to charge
+60 cents the next week, but ﬁnds he sells just 800 loaves—higher prices began
+to discourage buying . The baker quickly lowers the price back to 55 cents a
+loaf due to decreasing sales volume and shrinking pro ﬁts. The point is, he
+had to raise prices too far above value to be sure that he had found a price that
+both he and the consumer perceived to be fair. The baker ’s pricing method
+created an excess of 5 cents, the difference between the 60-cent extreme and
+55-cent value.
+1 J. Peter Steidlmayer and Kevin Koy, Markets & Market Logic (Chicago: The Free Press,
+1986).
+110
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:25 Page 111
+Similarly, the market must auction too high to know when prices are
+perceived to be above value and too low to know which prices are
+considered to be below value. The potential for market excess occurs
+any time price trends signi ﬁcantly out of balance, or away from value. Excess
+is created when the other timeframe recognizes an opportunity and aggressively enters
+the market, returning price to the perceived area of value. Evidence of the resulting
+excess, in both the day and longer timeframe, can be identi ﬁed through
+market structure.
+Signs of Excess
+By de ﬁnition, excess is useful only in hindsight analysis, for it is not
+identiﬁable until it has already formed. While this is, in fact, true, many
+of the structural characteristics re ﬂected by the Pro ﬁle help identify excess
+quickly. Tails, for example, are simply day timeframe auction excess. Day
+timeframe excess is illustrated in Figure 4.27.
+In Figure 4.27, the other timeframe was active on both ends of the range,
+entering aggressively and creating day timeframe excess on both extremes.
+Price auctioned lower in A period and was met by a strong other timeframe
+FIGURE 4.27 Day Timeframe Excess. Japanese Yen, March 8, 1988.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+111COMPETENT
+
+3GC04 05/16/2013 15:16:26 Page 112
+buyer, establishing a buying tail. Conversely, an E period buying price probe
+was rejected by the other timeframe seller, creating a selling tail. Tails are
+perhaps the most common manifestation of excess, and they occur in a
+similar way in the long-term auction process. Long-term excess is covered
+later in “Long-Term Trading. ”
+Let’s take a moment to look at excess from another, more conceptual,
+perspective. Any time a given price level is rejected quickly by the market,
+excess is formed. The single prints separating the two areas of a Double
+Distribution Trend day are a variety of excess. Just like a tail, they represent
+prices perceived as away from value by the other timeframe. A gap is also a
+form of market excess, for it is, in effect, an invisible tail.
+The importance of any type of excess is that it represents an area that
+should serve as support or resistance to price in the future. As long as
+conditions have not changed markedly, the other timeframe participant that
+drove price so vehemently should react similarly at those same price levels.
+This is why a tail can be used to estimate range potential, for it is a reliable
+benchmark by which to gauge future activity.
+The Rotation Factor
+As we near the end of Day Timeframe Auction Rotations, we again address
+the question “Which way is the market trying to go? ” Thus far, we have
+discussed concepts such as directional conviction, initiative and responsive
+activity, and other timeframe control —all of which provide bits and pieces
+of the answer to the ﬁrst of the two Big Questions. In the day timeframe,
+however, we have yet to provide a ﬁnite, objective answer to the question of
+market direction. We present here a simple, objective means for evaluating
+day timeframe attempted direction based on the market ’s half-hour auction
+rotations. It is called the Rotation Factor.
+At any point in time within the day, segmenting the Pro ﬁle into half-hour
+auctions helps determine which other timeframe participant is currently in
+control (or that neither is in control). However, it is not always easy to
+determine which participant is exerting greater overall in ﬂuence. The
+Rotation Factor objectively evaluates a day ’s attempted direction. Each
+auction rotation is measured step-by-step, allowing the trader to discern
+overall daily directional attempts. Figure 4.28 provides reference for the
+following discussion on how to calculate the Rotation Factor.
+The method for assigning a value to each time period ’s auction rotation is
+relatively simple. If the high of the current time period is higher than the
+112
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:26 Page 113
+previous period’s high, then the rotation is given a þ1. If the high is lower
+than the previous period’ s high, then it is assigned a /C01. Similarly, if a time
+period’s low is higher than the previous period ’s low, then a value of þ1i s
+added. An auction bottom that is lower than the previous period ’s low
+receives a /C01. And if both periods ’ highs or lows come out even, then no
+value, or 0, is assigned. The same process is performed for each subsequent
+time period, ultimately resulting in a number that can provide a good
+indication of day timeframe sentiment. Figure 4.29, for instance, shows the
+Rotation Factor for a day in Treasury bonds. The cumulative rotation
+numbers across the time period tops totaled þ3, as did the ﬁgures across the
+auction bottoms. The net total for this day is þ6, which exhibits consistent
+buyer attempts throughout the day.
+It is important to keep in mind, howe ver, that the Rotation Factor only
+answers one of the two Big Questions —that is, which way the market is
+trying to go. Before any conclusions can be drawn, you must also
+determine if the market is doing a good job in its attempts to auction
+in that direction. The answer to this second Big Question requires a much
+more sweeping analysis than that which can be provided by a simple
+measure of the auction rotations. As we proceed through this chapter, we
+will thoroughly detail the methods necessary for determining a market ’s
+directional success.
+FIGURE 4.28 The Rotation Factor
+113COMPETENT
+
+3GC04 05/16/2013 15:16:26 Page 114
+FIGURE 4.29 The Rotation Factor. Application in Treasury Bonds.
+114
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:27 Page 115
+& Monitoring the POC or Fairest Price
+In the ﬁrst edition of Mind over Markets the point of control (POC) was
+described as the longest line, reading from left to right, closest to the center
+of the range; this is the price that attracted the greatest amount of time.
+Price advertises opportunities and time regulates all opportunities; because
+this price was accepted over the greatest amount of time it can also be
+viewed as the fairest price at which business was being conducted during the
+session. Monitoring the fairest price is the best way to visualize what
+timeframe is exerting control of the market. On a day in which there is little
+inﬂuence from the other or long timeframes the fairest price is less likely to
+migrate very far from the center of the range. When the other timeframe
+becomes more aggressive we will likely begin to see the fairest price migrate
+either higher or lower.
+Occasionally, a market will start th e day in a two-timeframe mode but
+then develop into a one-timeframe market. The Pro ﬁle structure might
+appear to be rotational when, in fact, either the other timeframe buyer or
+seller has taken control. This is often a dif ﬁcult situation to identify quickly.
+Thus the trader must learn to recogn ize the underlying conditions that
+often precede such activity, and then monitor those conditions closely. A
+change of control often occurs when price auctions near or beyond the
+day’s extremes and fails to follow throug h, causing the auction to reverse
+and auction aggressively (one timeframe) in the opposite direction. A
+running Pro ﬁle starting with the time period of potential change (a tail or
+b r e a k o u t )i sa ne f f e c t i v em e a n sf o rmonitoring intraday transition. You
+should start a new Pro ﬁle by splitting the current period away from the
+earlier periods.
+The purpose in splitting the Pro ﬁle is so that you can monitor the
+migration of the fairest price level. The most important aspect of
+monitoring the POC or fairest price level is the ability to visualize the
+potential change or no change in the fairest price level. A chess champion
+can visualize the huge complexity of potential moves to be made by both
+him and his opponent far in advance. Similarly, a successful day trader can
+visualize how different market activity will affect the migration of the
+fairest price level.
+Using Figures 4.30 through 4.34, let us closely examine a day in Treasury
+bonds, discussing the visualization process that occurs as the trading session
+progresses.
+115COMPETENT
+
+3GC04 05/16/2013 15:16:27 Page 116
+9:30 a.m. Figure 4.30
+The fairest price or POC is actually between 99 00 and 98 31, for both prices
+have equal length and the center of the range is between them. Range
+extension to either side will change the POC (the longest line closest to the
+FIGURE 4.30 9 : 30 a.m. (The Point of Control, Shown Here to Be at 99 to 00, Is
+Actually between 98 to 31 and 99 to 00.)
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+116
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:28 Page 117
+center of the range). Following range extension take the total range for the
+day and divide by 2 to ﬁnd the center of the range. As you begin to watch the
+markets you will begin to visualize what effect, if any, range extension will
+have; if the market has spent too much time at a single level range extension
+it will not change the fairest price level; however, a combination of time and
+range extension can change fairest price level.
+FIGURE 4.31 Trading in Treasury Bonds —10:00 a.m.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+117COMPETENT
+
+3GC04 05/16/2013 15:16:28 Page 118
+10:00 a.m. Figure 4.31
+At the end of D period, the POC moves to 99 00, due to the single tick of
+buying range extension. A continual rise in the fairest price level indicates
+consistent other timeframe buying. Caution: Everything has to be continu-
+ally viewed within context; the same developing market structure that
+occurs within the previous day ’s range is potentially less important than if it
+FIGURE 4.32 Trading in Treasury Bonds —10:30 a.m.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+118
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:29 Page 119
+were taking place when the market was out of balance relative to the
+previous day ’s structure.
+10:30 a.m. Figure 4.32
+The POC moves higher in E period; it may seem improbable that the POC
+can move so quickly and cause such dramatic swings in implications;
+however, long or short inventory can be acquired or liquidated in a
+minimal amount of time, creating control shifts within a single time
+period.
+After E Period, it is possible to start visualizing potential auction
+rotations. If F period trades at the POC (99 03) and auctions lower the
+fairest price to conduct business will decline. If F period begins to trade
+higher followed by G and H the fairest price will rise, indicating
+that timeframes beyond the day timeframe are continuing to push the
+market higher.
+Noon Figure 4.33
+Auctions in F, G, and H period raise the POC or fairest price at which
+business is being conducted; buyers beyond the day timeframe continue to
+press the market higher.
+Price advertises all market opportunities, while time is the regulator of all
+those opportunities. In our current example, while price continues to press
+higher, time is restricting the advance. Notice how the POC or fairest price
+level to conduct business continues to become more prominent than
+the surrounding prices. A healthier market would see a more elongated
+Market Proﬁ le. The Market Pro ﬁle gives the market a readable two-
+dimensional structure.
+2:00 p.m. Figure 4.34
+Notice that the fairest price level has not changed since noon, Figure 4.33.
+The POC and fairest price to conduct business are one and the same; it is
+easier to appreciate what is occurring in the market if you think in terms of
+the fairest price; for example, in the last two ﬁgures any buying that took
+place above the fairest price level saw buyers buying price above the fairest
+price. When this is occurring traders are taking above-average risk; when we
+trade we like to constantly think in terms of odds. Any selling, relative to the
+119COMPETENT
+
+3GC04 05/16/2013 15:16:29 Page 120
+fairest price level, would be considered selling short-in-the-hole or selling
+price below value.
+The Close
+The last indication of day timeframe market sentiment is embodied in the
+day’sc l o s e ;f a rt o om u c he m p h a s i si so f t e np l a c e du p o nt h ec l o s ea n dw h a t
+FIGURE 4.33 Trading in Treasury Bonds —Noon
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+120
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:29 Page 121
+the close portends for the following day. The close does, however, often
+greatly in ﬂuence overnight traders who continue to trade in the direction
+of the close. Overnight inventory will be covered in the ﬁnal chapter,
+entitled “Expert.”
+FIGURE 4.34 Trading in Treasury Bonds —2:00 p.m.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+121COMPETENT
+
+3GC04 05/16/2013 15:16:30 Page 122
+& Day Timeframe Visualization and
+Pattern Recognition
+Garry Kasparov, the world chess champion, once challenged 59 school-
+children in separate games of chess—all at once . The competition took place
+in a Bronx gymnasium with the chess tables set up in the form of a large
+square. The expert strolled from board to board, selecting his moves.
+He spent very little time making decisions, while each of his opponents had
+all the time they needed. While a child is no match for the skilled
+Kasparov, taking on 59 children at once is a challenge to any one individual,
+regardless of skill level. Yet, he handily beat 57 of the students, while two
+proud young chess players managed to take him to a draw. How did
+Kasparov do it, particularly in such a short amount of time? Playing —not
+to mention winning —57 matches simultaneously requires something more
+than skill alone.
+Over the course of his chess career, Kasparov has probably experienced
+nearly every conceivable arrangement of the game ’s playing pieces. There
+are a variety of known and recognizable chess strategies, openings, and so
+on. Quite possibly, Kasparov was relying on pattern recognition . He was
+speed-reading, or visualizing, the board, recognizing patterns and making
+decisions based on past experience in similar situations. Pattern recognition,
+or visualization, begins to materialize after extensive practice and experience
+in practically any endeavor, whether it be playing chess, predicting the
+weather, diagnosing a patient, or trading.
+As a trader gains more and more experience observing and trading using
+the Market Proﬁle, a number of recognizable patterns begin to surface in day
+timeframe structure. Virtually every structural feature of the Pro ﬁle
+involves pattern recognition in one form or another, and most play a
+part in visualizing the developing day timeframe structure. For example, an
+Open-Drive outside of the previous day ’s range is a pattern that allows a
+trader to immediately visualize a Trend day scenario and sustained price
+movement throughout the day. Conversely, an Open-Auction in value is
+usually a good indication of a more balanced, trading type of day. This
+information enables a trader to visualize and estimate the potential extremes
+of the day ’s range.
+Successful trading is assisted by successful visualization. Monitoring the
+opening call and open activity allows a trader to visualize the formation of
+the day’s auction rotations. In turn, observing the evolving auctions makes it
+possible to visualize the type of day pattern that might emerge. Recognizing
+122
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:31 Page 123
+certain day types and structural patterns allows the visualization of trade
+facilitation and attempted market direction. All these factors contribute to
+the ongoing visualization process and make up the big picture for the day
+timeframe.
+We will discuss here three distinctive patterns that have particularly
+interesting implications for day timeframe visualization: short covering
+rallies, long liquidation breaks, and ledges.
+Short-Covering Rallies
+Probably one of the market’s most deceptive and misunderstood behaviors is
+known as short covering. Almost all rallies start with “old business” covering
+their short positions, which at least temporarily causes price to auction
+higher. If this rally is not accompanied by new buying, it is usually due solely
+to short covering.
+Short covering often follows a day (or several days) of strong selling
+activity. As the market moves farther out of balance, participants simply
+become “too short.” A sharp rally, generally occurring on or soon after the
+open, follows as participants enter to cover (buy back) their short positions.
+The need to cover may be a result of: (1) locals simply selling so much that
+their inventories become too short; (2) proﬁt-taking after an extended down
+move; or (3) other timeframe participants with short positions who are
+forced to exit. Like a kettle that whistles when too much steam has built up
+inside, a short-covering rally is a short-term event that relieves temporary
+market pressure.
+After recent strong selling activity, the swift rally that is characteristic of
+short covering can be easily misinterpreted as aggressive other timeframe
+buying. However, if the rally is truly caused by short covering and not new
+buying interest, the market will often resume its prior course once the
+selling imbalance has been neutralized. Unfortunately, such quick and erratic
+activity can easily heighten market anxiety and cause traders to exit a trade
+far too early, or even exit shorts and enter longs. When identi ﬁed and
+interpreted properly, however, short covering often generates a market-
+created opportunity to sell.
+As illustrated in Figure 4.35, a short covering rally (that is not
+accompanied by new buying) resembles the letter P, or a half-completed
+Proﬁle. Once the covering diminishes, price usually recedes and corrects
+itself, in effect, ﬁlling in the lower half of the range. The trader’s ﬁrst alert to
+potential short covering is the swift, excited rally that is immediately
+123COMPETENT
+
+3GC04 05/16/2013 15:16:32 Page 124
+followed by the virtual disappearance of the buyer. The rally stalls almost as
+quickly as it got started. Short covering is caused by old business, not by new
+participants entering the market .
+This is not to say that every time a market rallies quickly and stalls it is the
+result of short covering. There are situations in which the market will rally,
+stall, then rally further. For example, the top of a bracket can offer sufﬁcient
+resistance to slow price after a strong rally. Once price breaks through the
+bracket, however, the rally will generally resume with renewed force.
+Figure 4.36 demonstrates this scenario. How, then, can a trader tell the two
+apart? Let us refer to Figure 4.37 for illustration.
+FIGURE 4.35 Day Timeframe Short Covering Occurring in Three Markets: Gold,
+February 24, 1988; Treasury Bonds, February 19, 1988; Japanese Yen, February 18, 1988
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+124
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:32 Page 125
+FIGURE 4.36 Exception to Short Covering Occurring in the Japanese Yen, March 7,
+1988
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+125COMPETENT
+
+3GC04 05/16/2013 15:16:33 Page 126
+In Figure 4.36, the P formation is evident through E period in the S&P
+market. The individual half-hour auctions for B through E periods are
+separated to show the short covering rotations, followed by the Pro ﬁle for
+the same period, the B to H Pro ﬁle, and ﬁnally the completed day. It is
+evident that after the initial rally in B period, each subsequent half-hour
+auction did a worse job of facilitating trade with the buyer. Nearly every
+successive higher auction was lower than the previous auction high. Compare
+FIGURE 4.37 Short Covering Occurring in the March S&P 500, January 20, 1988
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+126
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:33 Page 127
+this formation closely to the formation in Figure 4.36. In Figure 4.36, the
+buyer successfully managed to hold his ground, while in Figure 4.37 the
+buyer gradually lost ground.
+Figure 4.37 projects the waning buyer strength. Through E period, the
+half-completed Proﬁle is apparent, looking as if the market needs to rotate
+downward and ﬁll in the other half. By F period, the short covering begins to
+dissipate, sellers reenter and the day ’s structure begins to close in on itself.
+In addition, Figure 4.37 illustrates a unique phenomenon not uncommon
+during short covering rallies. After the initial rally, the S&P actually
+switched to a one-timeframe selling mode beginning with the formation
+of the high during C period (each successive auction was equal to or lower
+than the previous half-hour auction without extending beyond the high).
+Long-Liquidation Breaks
+The opposite side of a short-covering rally is the long-liquidation break. The
+market forces that cause long liquidation are the opposite of those that
+trigger short covering. Due to locals who have gotten too long (bought too
+much) or a large number of other timeframe participants exiting their long
+positions after an extended up trend, the quick sale drives price swiftly
+downward. Again, this selling break is primarily caused by the liquidation of
+old long positions, not placing of new shorts. Thus, the liquidating break
+generally lasts as long as there are longs to cover (unless the selling break
+brings new business into the market and exhibits follow-through). Once
+the “sale” is over, the market begins to correct itself. The resulting pattern
+often takes the shape of a b (the inverse of the short covering P formation).
+Figure 4.38 illustrates a long-liquidation break.
+In the S&P market on this day, the market opened and drove sharply
+lower through C period. As is characteristic of a long-liquidation break,
+subsequent time periods showed a lack of seller continuation and a transition
+to one-timeframe buying (in this case, through H period). This particular
+example is not nearly as perfect as the short-covering scenario highlighted on
+the preceding pages—and few are. Notice that in I period the S&P auctioned
+down near the C period lows once again. However, the seller ’s inability to
+auction below the C period lows reaf ﬁrmed the lack of seller follow-through
+and the continued buyer strength. Once the I period auction failed to attract
+new selling, buyers reemerged and completed the Pro ﬁle.
+The liquidation occurring on this day is a vivid illustration of the
+importance of visualization and pattern recognition. If you become too
+127COMPETENT
+
+3GC04 05/16/2013 15:16:33 Page 128
+involved in the minute-to minute price movements, it is easy to fall victim to
+tunnel vision. The ability to visualize promotes the objectivity that is so
+necessary for developing a holistic view of the marketplace.
+Summary of Short Covering and Long
+Liquidation
+A Proﬁ le beginning to develop the shape of a P or a b does not imply that
+short covering or long liquidation is occurring. Remember, all facts are
+FIGURE 4.38 Day Timeframe Long Liquidation Occurring in the March S&P 500,
+February 2, 1988
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+128
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:34 Page 129
+surrounded by other circumstances. Properly evaluating short-covering or
+long-liquidation patterns requires that the trader make careful note of the
+underlying conditions prevailing in the market and the requisite characteristics
+that signify each pattern. The main considerations are: (1) the recent market
+direction compared to the formation, (2) the open—near the low for a short
+covering and near the high for long liquidation, (3) the subsequent non-
+continuation after a drive away from the open, and (4) gradually retracing
+auctions as the short-term buying or selling releases temporary pressure.
+& Ledges
+A ledge is a rather strange, awkward-looking formation. In effect, ledges
+resemble one half of a normal distribution—as though someone chopped the
+Proﬁle in two. Ledges form when a market repeatedly attracts the
+responsive participant in its attempt to auction in a given direction.
+Consequently, the market stalls again and again at one particular price level.
+The half-completed structure of a ledge tends to make a trader feel
+uneasy. It seems as though something is bound to happen, that the day ’s
+Proﬁle is still evolving. Logically and intuitively, the market is almostexpected
+to spill over the ledge and ﬁll in the day’s Proﬁle. However, if it does not and
+the ledge holds, the market may move signiﬁcantly in the opposite direction.
+The key to successfully trading a ledge lies in monitoring the activity around
+the ledge for clues regarding which scenario will come to pass.
+A ledge is often the result of short covering or long liquidation. The
+market moves in one direction with short-term conviction, then suddenly
+stalls. There is no follow-through to sustain the auction. The market
+auctions up, for example, and stalls once the participants who were long
+have covered their positions. As time goes on, one of two events can occur:
+(1) the lack of continuation to the upside gives sellers con ﬁdence to auction
+price below the ledge; or (2) the ledge offers support, and buyers enter to
+resume the up trend. A typical ledge pattern is shown in Figure 4.39.
+The dynamics governing a day timeframe ledge are similar to those
+underlying a long-term breakout from a balanced area. Several days of
+overlapping value generally indicate that a market is in balance. A breakout
+in either direction is a sign that the market is coming out of balance, and
+trades should be placed in the direction of the breakout. Similarly, a ledge is
+an indication of day timeframe balance, and a breakout from the ledge
+indicates a departure from balance. In terms of trading applications, if price
+129COMPETENT
+
+3GC04 05/16/2013 15:16:34 Page 130
+auctions more than a few ticks “off the ledge,” trades should be placed in the
+direction of the breakout (unless there are extraneous market conditions
+present—news events, etc.). In Figure 4.39, for example, shorts should
+have been placed at 4472 when gold dropped off the 4476 ledge in H period.
+Summary
+The three-day timeframe patterns introduced here are but a small fraction of
+the total number of patterns that exist in the marketplace. The different
+opening types each form their own identiﬁable pattern. As the market’s half-
+FIGURE 4.39 A Ledge Pattern in June Gold, May 3, 1988
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+130
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:35 Page 131
+hour auctions unfold, the patterns characteristic of the different day types
+begin to emerge. Almost every aspect of the market’s auction process can be
+categorized as some sort of pattern, although not all of them are as speciﬁca s
+short covering, long liquidation, and ledge formations.
+The importance of pattern recognition is not in the act of labeling
+different market structures. Rather, pattern recognition is essential for
+understanding current market activity, and more important, learning to
+visualize future market development.
+& High- and Low-Volume Areas
+To conclude our discussion of Day Timeframe Trading, we will examine
+high- and low-volume areas and their use in identifying changes in market
+sentiment. Market change is accompanied by both risk and opportunity.
+The key to securing optimal trade location is the ability to identify market
+change as it is developing, before the change is con ﬁrmed by structure. By
+monitoring signi ﬁcant volume-generated reference points, a trader can
+anticipate market behavior and maximize trade location in the early stages
+of change.
+High-Volume Areas
+High-volume concentrations develop when the market spends a relatively
+large amount of time trading within a narrow range of prices. Both the buyer
+and seller are active, forming a short-term balance region in which price
+slows to accommodate two-sided trade. In other words, the market
+perceives that area to be fair, and volume builds over a period of time.
+In the shorter timeframes, high-vo lume areas represent the market ’s
+most recent perception of value and, therefore, have a tendency to attract
+price. Naturally, all markets even tually undergo change and leave the
+high-volume area in search of new value. Should the market subsequently
+return to those price levels, the high volume region should once again
+attract (slow) price.
+We caution that the market ’s memory is primarily short term. The
+longer price remains away from a speci ﬁc region of acceptance, the less
+signiﬁcance the high volume will have on the market as it reenters that
+region. However, with regard to day and swing traders, an area of
+previously established high volume should slow price movement long
+enough to provide suf ﬁcient time to enter or exit a trade.
+131COMPETENT
+
+3GC04 05/16/2013 15:16:35 Page 132
+For example, suppose the swing auction in Treasury bonds is up, but the
+market probes downward into an area of previous high volume. The slowing
+of price should provide time to enter a responsive long and then monitor it
+for the reemergence of the buyer. Similarly, when seeking to exit an existing
+long, a trader can be relatively sure that when a market moves up into a
+high-volume area, price will slow enough to allow time to liquidate the long
+position.
+Identifying High-Volume Levels
+Depending on the data vendor, day timeframe traders have three potential
+sources for high-volume price information:
+1. The Liquidity Data Bank (LDB). Shown in Figure 4.40, the LDB displays
+individual price volume information (as discussed earlier). With respect
+to isolating areas of high volume, the most signi ﬁcant ﬁgure is found in
+the %Vol column. These ﬁgures represent the percentage of total
+volume occurring at each price traded during the day. In Figure
+4.40, the area marked near the center of the range —89 to 05 through
+89 to 08—represents the four prices showing the greatest volume during
+trade on the 25th. In other words, 9.7 percent of the day ’s trade took
+place at 89 to 08, while 10.4 percent occurred at 89 to 07, and so forth.
+These four prices add up to 40.3 percent of the day’s trade and represent
+an area where the following trading session ’s auction rotations should
+slow, allowing time to position or exit a trade (if an opportunity is
+presented at all).
+2. The Market Pro ﬁle Graphic. For those markets without the bene ﬁto f
+LDB information, the Market Pro ﬁle graphic provides solid structural
+clues regarding the day ’s high-volume levels. In the absence of real
+volume ﬁgures, the second best measure of high-volume concentrations
+are the high TPO prices surrounding the point of control. The thick,
+middle portion of the Pro ﬁle usually closely parallels the LDB high-
+volume prices. Price should slow as it enters the “fat” region of the
+previous trading session ’s Pro ﬁle.
+3. Tick Volume. Tick volume is available through several quote services,
+some of which now provide a tick-volume graphic representing the
+relative “tick” volume for each price traded as the day ’s structure
+evolves. Readers should note that tick volume measures the number
+of trades that take place; it does not re ﬂect the actual contract volume in
+each trade. Thus, one tick may equal two contracts or 2,000 contracts—
+132
+MIND OVER MARKETS
+
+
+
+3GC04 05/16/2013 15:16:36 Page 134
+quite a difference from a trading logic standpoint. Moreover, on low-
+volume days (like holidays) tick volume can register quite high
+because of heavy local activity, while in reality, actual volume is
+low. Still, high tick-volume prices generally coincide closely with the
+high TPO prices and, therefore, may be a useful estimate of the high-
+volume prices (Figure 4.41). When using tick volume, traders simply
+need to be more aware of the underlying liquidity of the market in
+which they are trading.
+High-Volume Examples
+Example 1: Up Auction; Probe down into High-Volume Area
+During late October, Treasury bonds were in the midst of a long-term
+buying auction. As is demonstrated by Figure 4.42, October 25 recorded
+high-volume prices in the 89 to 05 to 89 to 08 region. After a higher opening
+on the 26th, responsive sellers attempted to auction price lower during A
+and B periods. The selling auctions eventually slowed near the area of the
+highest volume concentrations of the previous day. Buyers then entered the
+market and returned price above the 25th ’s value area.
+Given that the long-term direction was up and that the bond market had
+opened higher, traders looking for a good location to place a long could
+expect price to slow if it auctioned down near the high-volume area of the
+25th. If the buying auction was exceptionally strong, however, price would
+not have returned to the high-volume area at all. It is important to stress that
+traders should not expect the market to stop precisely at the high-volume
+levels—remember, high volume attracts price, but it is not a rigid ﬂoor or
+ceiling. It is logical for the market to trade around a high-volume area. Thus,
+the market could just as easily ﬁnd support or resistance before the high-
+volume region as beyond it. The key to taking advantage of high volume is:
+(1) do not try to be perfect—ﬁrst execute the trade; and then (2) place your
+conﬁdence in the slowing properties of volume. If price had subsequently
+been accepted below the high-volume area, traders would have been alerted
+that market perceptions of value had changed. Long positions should have
+been exited immediately.
+While October 26 did not evolve into a big day, it did show general
+continuation to the upside through higher value placement. Moreover, when
+the Treasury bond market attempted to auction lower in C period, price
+slowed and found support at the high-volume levels. Day traders could
+134
+MIND OVER MARKETS
+
+
+
+3GC04 05/16/2013 15:16:38 Page 136
+observe the downward testing to 89 to 10, place longs against that level, and
+rely on the slowing properties of volume should price probe lower.
+Example 2: Down Auction; Probe up into High-Volume Area
+Figure 4.43 shows Treasury bonds at the start of a potential short-term
+down auction. September 14 demonstrates a Normal Variation selling day,
+characterized by a strong responsive selling tail and late selling range
+extension in K period, resulting in a close in the lower half of the range.
+The unusually large selling tail alerted traders to potential buying excess on
+the high. Figure 4.43 shows the Proﬁles for September 14 and 15, along with
+the %Vol ﬁgures for both. The 14th ’s high-volume prices spanned from
+roughly 88 to 20 to 88 to 25, accounting for 53.7 percent of the day ’s
+FIGURE 4.42 High-Volume Areas. December Treasury Bonds, October 25 and 26,
+1988.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+136
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:39 Page 137
+volume. On September 15, bonds opened and auctioned within the area of
+the 14th ’s high-volume concentrations. The A, B, and C period rotations
+within this high-volume region demonstrated the time offered by high
+volume—time to enter or exit a trade. Traders may have chosen to use this
+particular opportunity in one of two ways, depending on their level of
+conﬁdence in the start of the down auction:
+1. No trade until more information was furnished by the market. The
+morning’s auction rotations within the previous day ’s high-volume areas
+FIGURE 4.43 High-Volume Areas. December Treasury Bonds, September 14 and 15,
+1988.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+137COMPETENT
+
+3GC04 05/16/2013 15:16:39 Page 138
+indicated balance. Traders may have elected to enter shorts on a
+breakout of this balance, which occurred in H period.
+2. Those with more faith in the strength of seller conviction may have used
+the time offered early in the morning to enter shorts with good trade
+location. When a C period buying probe beyond the initial balance (A
+and B periods in Treasury bonds) met with rejection just above the high-
+volume area (a form of auction failure), traders recognizing the contin-
+ued strength of the seller could have con ﬁdently entered short trades (or
+exited longs). On the other hand, had price auctioned higher, above 88
+to 26 and into the low volume price levels, traders would have been alerted
+that conditions had changed. September 15 eventually developed Double
+Distribution Selling Trend structure, generating overlapping to lower
+values in the direction of the short-term auction.
+Low-Volume Areas
+Low volume typically represents other timeframe directional conviction.
+Therefore, it is more likely to see low-volume areas occurring in
+unbalanced, trending markets. Low-volume prices are caused by the
+same forces that create excess and usually exhibit the same characteristics:
+gaps, single TPO prints, and tails (short and long term).
+When the rejection demonstrated by a low-volume area develops, short-
+term strategy is to place trades using the area of price rejection for support
+or resistance. The low-volume area, like excess, should hold against future
+auction rotations. For example, single TPO prints separating a Double
+Distribution Selling Trend day indicate swift rejection of the initial distri-
+bution in search of a new, lower-value area. Shorts placed just below the
+single-print, low-volume area should offer good day timeframe trade
+location. However, if price auctions back up through the single prints,
+then market sentiment has changed and shorts should be exited. When price
+auctions through an area of previous low volume, the other timeframe
+conviction that initially in ﬂuenced price has changed. Traders should heed
+the market ’s warning and exit any opposing trades.
+Imagine a low-volume area as a balloon. The surface of the balloon offers
+resistance to the probing of the tip of a pencil. Once the pencil pierces the
+balloon, however, there is nothing to stop its motion in the direction of the
+initial probe. If a price probe penetrates the extreme of a low-volume region,
+then the subsequent price movement is often swift through the remainder of
+the low-volume area. However, like the balloon, the low-volume area“gives”
+138
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:39 Page 139
+before it breaks. Price must often trade substantially through the low-volume
+area before it no longer offers support or resistance.
+The means to identify low-volume areas are similar to those previously
+covered in the high-volume discussion. The most signiﬁcant measure is again
+found in the %Vol column of the LDB, followed by structural indicators, such
+as tails and single TPO prints, and tick volume. As an example of using real
+volume levels, let us examine the September 15 LDB, shown in Figure 4.44.
+FIGURE 4.44 Low-Volume Areas. December Treasury Bonds, September 15, 1988.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+139COMPETENT
+
+3GC04 05/16/2013 15:16:41 Page 140
+Two obvious low-volume price areas that came into play on this day span
+from 88 to 25 to 88 to 26, and from 88 to 12 to 88 to 16. The low volume at
+the upper extreme of the day ’s range represents rejection of the 88 to 26
+high. The lower volumes in the center of the range suggest that aggressive
+other timeframe sellers drove price lower with conviction. These ﬁve prices
+add up to only 12.6 percent of the day ’s trade and represent a region where
+future auction rotations will probably be rejected rather than slowed.
+This rejection can assume one of two forms: (1) a dramatic reversal if the
+low-volume area holds, visually represented by a tail, or (2) swift
+continuation back through the low-volume area, commonly represented
+by single TPO prints.
+Low-Volume Examples
+Example 1: Low Volume as Resistance
+At the time of this example, Treasury bonds had formed short-term
+buying excess at 89 to 09 on September 14 (circled in Figure 4.45) and were
+starting a down auction. September 15 developed a late-forming Double
+Distribution Selling Trend day (Figure 4.46), con ﬁrming the buying excess.
+Figure 4.46 displays the Proﬁ les for the 15th and 16th, and their accompa-
+nying price/volume ﬁgures. Again, the low-volume area from 88 to 12 to 88
+to 16 on the 15th represents swift continuation and other timeframe seller
+conviction. This territory should offer resistance during subsequent buying
+attempts, at least over the short term.
+Two scenarios may confront a trader looking to sell on the 16th. First,
+assuming an unchanged to lower opening, good trade location would be
+gained just below the 88 to 12 to 88 to 16 low-volume region. Ideally, price
+would test higher and be rejected, providing an opportunity to place shorts
+near the 16th’s highs. If the market is extremely weak, however, price may
+never auction that high. This brings us to the second scenario, again
+assuming an unchanged to lower open. If bonds show early selling via
+an Open-Drive type of opening, there will be no ideal opportunity for
+short placement. In such a high conviction situation, it is best to position
+shorts early and then monitor subsequent activity for continuation. Here,
+the low-volume area acts as a form of excess, giving credence to the
+developing down auction.
+As Figure 4.46 illustrates, on September 16 bonds gapped open below the
+15th’s lows, indicating potential seller continuation. The lower opening
+140
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:41 Page 141
+proved to be too low, however, and responsive buyers entered the market
+to take advantage of price perceived to be below value. Subsequent time
+periods showed buyers struggling to auction price higher. Eventually, the
+buying attempts met with rejection at the 88 to 12 level —the bottom of
+the low-volume area separating the two distributions from September 15.
+FIGURE 4.45 Low-Volume Areas. December Treasury Bond —Excess
+Data Courtesy of Commodity Quote Graphics. Copyright Board of Trade of the City of
+Chicago 1984. All Rights Reserved.
+141COMPETENT
+
+3GC04 05/16/2013 15:16:41 Page 142
+The failure to auction back into the low-volume region offered traders an
+excellent opportunity to place short positions.
+Ultimately, day timeframe resistance was found just below the low-
+volume area and the single print from the previous day ’s selling Trend
+structure. As with anticipating price slowing near high-volume areas, it is
+equally important that traders avoid trying to achieve perfect trade location
+near the region of low volume. The keys to taking advantage of low-volume
+areas are: (1) keep accurate notes of where they are; (2) know in which
+FIGURE 4.46 Low-Volume Areas. December Treasury Bonds, September 15 and 16,
+1988.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+142
+MIND OVER MARKETS
+
+3GC04 05/16/2013 15:16:43 Page 143
+direction you expect to see rejection and monitor for signs of that rejection;
+(3) place orders ahead of time at price levels representing good trade
+location to insure execution; and (4) abandon low-volume strategies if price
+builds acceptance beyond previous low-volume regions (a price probe
+pierces the “balloon”).
+Despite the obvious structural buying preference throughout the day ’s
+activity, September 16 resulted in lower values. This fact, along with the
+buyer’s inability to auction price beyond the low-volume area from the 15th,
+suggested that other timeframe control remained in the hands of the seller.
+Example 2: High and Low Volume Used Together
+Activity on the following day, September 19, shows an integration of the
+logical workings of both high- and low-volume areas. In Figure 4.47, the
+Treasury bond market opened at 88 to 09 and found early rejection just
+below the 88 to 11 and 88 to 12 low-volume prices that formed the highs of
+FIGURE 4.47 Low-Volume Areas. December Treasury Bonds, September 16 and 19,
+1988.
+Copyright Board of Trade of the City of Chicago 1984. All Rights Reserved.
+143COMPETENT
+
+3GC04 05/16/2013 15:16:45 Page 144
+September 16. Sellers easily auctioned through the 88 to 03 level, despite its
+low-volume percentage (0.8 percent), increasing con ﬁdence in short trades.
+The fact that price auctioned through 88 to 03 on the 19th con ﬁrmed that
+this area that had supported the previous afternoon ’s buying auctions was no
+longer valid.
+From a Pro ﬁle standpoint, note that activity on September 19 generated
+an initiative selling tail directly below the low-volume region of the 16th. In
+addition, the high-volume levels of the 16th (around 88 to 06 and 88 to 07)
+slowed price enough to allow traders time to place shorts with initiative
+selling activity.
+Summary
+The following is a brief listing of the salient concepts involved in under-
+standing high- and low-volume areas:
+1. Both high- and low-volume regions may be present on the same day if a
+transition takes place— if a market evolves from a balanced, two-
+timeframe market to one-timeframe trade, or vice versa.
+2. Low volume represents rejection, but if the market should return to
+auction beyond the low-volume area and build value, then directional
+conviction has changed, and the region is no longer a valid reference
+point.
+3. Both high- and low-volume areas represent support or resistance, but in
+vastly different ways.
+4. Traders can expect to be able to place or exit trades within high-volume
+areas in anticipation of their slowing effect on price. Low volume, on the
+other hand, represents swift rejection. Therefore, trades should be
+placed or exited in front of that region, for the other timeframe
+participant that initially drove price should reject any auction attempts
+near the low-volume area.
+High- and low-volume areas do not represent “mechanical” trades. They
+do, however, provide useful reference points that enable traders to visualize
+potential future activity. The importance of such reference points lies in the
+detection of market change. By monitoring activity around high- and low-
+volume areas, a trader can determine whether or not directional conviction
+has changed since the area was formed. Through the detection of funda-
+mental change, traders can better manage their risk and identify areas
+offering favorable trade location.
+144
+MIND OVER MARKETS

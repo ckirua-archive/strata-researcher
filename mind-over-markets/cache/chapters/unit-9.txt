@@ -1,0 +1,280 @@
+3GBAPP01 04/23/2013 10:35:18 Page 331
+APPENDIX 1
+Value-Area
+Calculation
+T
+he value area represents the area of greatest trade facilitation and
+acceptance of value in the day timeframe and is signi ﬁed by the price
+region where 70 percent of the day’ s volume occurred. It can be calculated
+using either actual price/volume numbers or approximated by substituting
+TPOs when volume is not available.
+& Volume Value-Area Calculation
+Figure A1.1 illustrates how to calculate the volume value area. First, identify
+the price at which the greatest volume occurred. Then, sum the volumes
+occurring at the two prices directly above the high-volume price and
+compare it to the total volume of the two prices below the high-volume
+price. The dual price total with the highest volume becomes part of the value
+area. This process continues until 70 percent of the volume is reached.
+In Figure A1.1, the greatest volume (22,168) occurred at 96 –12. The
+total volume for the two prices above 96 –12 is 34,491 (Sum of Dual Prices)
+and the two price total below is 43,773. Since the lower total is greater, it is
+added to the high-volume price as part of the value area. The same process is
+repeated, comparing the next two lower prices (96 –15 and 96 –16), to
+96–10 and 96–11 again. The lower total is higher and is, therefore, the next
+addition to the developing value area. This process is repeated until the
+volume reaches 70 percent of the day ’s total volume.
+331
+
+3GBAPP01 04/23/2013 10:35:18 Page 332
+& TPO Value-Area Calculation
+The calculation of the TPO value area follows the same general steps as the
+volume value area. First, count the total number of TPOs, including the
+single prints. Take 70 percent of this number to establish how many TPOs
+approximate 70 percent of the day ’s volume. Then, examine the two prices
+above and below the longest line on the Pro ﬁle, adding the two with a
+FIGURE A1.1 Volume Value-Area Calculation
+332
+APPENDIX 1
+
+3GBAPP01 04/23/2013 10:35:20 Page 333
+greater number of TPOs to the longest line. Continue this process until 70
+percent of the TPOs are included.
+Price Volume TPOs Selection Order
+100–04 A
+100–03 A
+100–02 AL
+100–01 AL
+100–00 AL
+99–31 AL
+99–30 AL
+99–29 AL
+99–28 ACGKL 10 4
+99–27 ABCGK
+99–26 ABCGHK 16 2
+99–25 ABCDEFGHIK
+99–24/C3 ABCDEFGHIJK 11 1
+99–23 BCDEFHIJK 16 3
+99–22 BCDEHIJ
+99–21 BCDJ 4 5 y
+99–20 BCD
+99–19 BC
+99–18 B
+99–17 B
+/C3 High TPO Price
+y Only the closest price is used since it ful ﬁlled the 70 percent or better
+volume requirement.
+Total TPOs ¼ 78 70% ¼ 54.6 or 55
+Value area is 99 –21 to 99 –28 (73%)
+For comparison, the volume value area was 99 –20 to 99 –30.
+333APPENDIX 1
+
+3GBAPP01 04/23/2013 10:35:20 Page 334
+
+3GBAPP02 04/23/2013 11:35:4 Page 335
+APPENDIX 2
+TPO versus
+Volume Proﬁles
+H
+umans have a fascination with numbers. We crave exactness and abhor
+ambiguity; if we can’t comfortably comprehend a piece of information,
+we often discard it in favor of contrary indicators that match our precon-
+ceived notions. Yet it is precisely in moments of uncertainty that the
+experienced trader identi ﬁes opportunity, like the savvy angler who looks
+for a subtle ripple in the slow water below a snag.
+Consider volume, which can serve to validate market opportunities. You
+must constantly ask yourself, “Is volume validating the current market
+direction?” Volume proﬁles (not to be confused with Market Pro ﬁles) show
+you exactly how much volume —including relative volume —occurred at
+each price, as well as the exact number of contracts for the entire session.
+See the example in Figure A2.1.
+To reiterate, the three main components of the auction process are:
+1. Price—advertises all opportunities.
+2. Time —regulates all opportunities.
+3. Volume —measures the success or failure of advertised opportunities.
+It’s important to note that what the volume pro ﬁle does not show is far
+more important to the way I trade that what it actually displays. I believe it is
+the more ambiguous combination of time and volume —rather than volume
+alone—that provides the most timely, relevant insight (when considered
+within the larger market context). Volume is important, but so is time,
+because a price that is not accepted over time is, in fact, rejected.
+335
+
+3GBAPP02 04/23/2013 11:35:4 Page 336
+All traders know the psychological pressure of time (tick, tick, tick). Being
+in a trade that begins to stall can create serious psychological doubt. And the
+longer a trade fails to advance in our favor, the longer we have to sit there
+imagining what might be going wrong. For example, the late liquidation or
+short-covering rally in the pit session may be the result of time running out for
+day traders, rather than a lack of volume. The most likely scenario is that these
+situations are caused by a combination of both factors.
+& Single Price Level Distortions
+It is not uncommon to witness much higher volume at or around a single
+price level. For example, the previous day ’s high or low, or the overnight
+FIGURE A2.1 Volume Example
+336
+APPENDIX 2
+
+3GBAPP02 04/23/2013 11:35:4 Page 337
+high or low, is likely to attract above-average trade. Additional examples
+include the opening and the halfback. When viewed on an absolute-volume
+basis, these levels may appear to be far more important than they deserve to
+be. Therefore, it ’s imperative to view volume in relation to time, which is
+more likely to smooth out these prominent levels, allowing us to better
+maintain a more complete overall perspective.
+& End of Day Total Volume versus Ongoing
+Volume throughout the Day
+Markets often develop a direction, or tone, for a single day. This direction
+may not be con ﬁrmed by volume, however, even while the auction
+continues until the close. In many instances, the movement is corrected
+the following day due to lack of volume. In other words, there is often a
+delay in the effect that such a low-volume move may have on a market.
+& Anomalies
+An anomaly is a single price or price level that lacks symmetry, which
+creates an unusual shape in the Market Pro ﬁle. Anomalies represent
+structural weakness, and they ’re created through a combination of time
+and price —and therefore may not show up on volume pro ﬁles. In fact,
+volume pro ﬁles alone often identify false anomalies, such as the previous
+day’s high or low, as discussed earlier. These points of structural weakness
+are often revisited during the current or following trading session.
+The graphic in Figure A2.2 will help make this point.
+It’s hard to believe that these two charts are from the same market on the
+same day. The difference is revealed by combining volume and time. In a
+conventionally constructed Market Proﬁ le, volume is estimated by multi-
+plying price x time —the greater the number of TPOs reading from left to
+right, the higher the estimated volume. While this method isn ’t perfect, I
+believe it offers superior insight to volume in a vacuum.
+The Market Proﬁle—with its extremely visual, pattern-forming TPOs—
+enables me to better answer pivotal questions about how volume is being
+distributed throughout the day:
+& Is volume being distributed within a rotational market?
+& Is volume being distributed as part of a trend?
+337APPENDIX 2
+
+3GBAPP02 04/23/2013 11:35:5 Page 338
+I start a new Market Proﬁle anytime I think that a new directional auction
+is underway. That way, I can compare the new volume to the old volume
+within the context of distinct directional movements.
+FIGURE A2.2 TPO Pro ﬁles Next to Volume Pro ﬁles
+338
+APPENDIX 2
+
+3GBAPP02 04/23/2013 11:35:5 Page 339
+& Too Focused on Volume
+Of course, volume is only one element to consider during any given trading
+day. Among the other considerations (discussed elsewhere in this book, and
+in Markets in Pro ﬁle) are:
+& Value—developing higher, lower, overlapping, and so on.
+& Which timeframe is in control (this is paramount).
+& Rotational trading day.
+& Trend day.
+& One-timeframing.
+& Short covering.
+& Long liquidation.
+& Conclusion
+After a lifetime spent observing markets, I choose to give more emphasis to
+the Market Pro ﬁle—with its evolving, multidimensional structure —
+because I believe it provides a more accurate representation of the auction
+process by juxtaposing volume and time. In addition, it smooths out aberra-
+tions when there is high volume at the opening price, as well as other static
+references, like the prior pit session high and low, and the overnight high
+and low.
+Ultimately, you must make your own decisions as you carefully choose
+which tools you use and which indicators you follow as you trade. Rest
+assured that no matter what you decide, there is never a single, simple
+answer. I suggest you compare volume proﬁ les and Market Proﬁ les side by
+side, writing down your observations as you see how they mirror and/or
+contradict each other. What does the ambiguity tell you? Can you identify
+change before your competitors (mostly laggards) transform opportunity
+into the familiar patterns of consensus?
+339APPENDIX 2
+
+3GBAPP02 04/23/2013 11:35:5 Page 340
+
+3GBLAST 05/16/2013 11:46:57 Page 341
+SUGGESTED READINGS
+D a l t o n ,J a m e s ,R o b e r tB e v a nD a l t o n ,a n dE r i cT .J o n e s .Markets in Pro ﬁle:
+Proﬁting from the Auction Process . Hoboken, NJ: John Wiley & Sons,
+2007.
+Gladwell, Malcolm. The Tipping Point . New York: Little, Brown and
+Company, 2000.
+Kahneman, Daniel. Thinking, Fast and Slow . New York: Farrar, Straus and
+Giroux, 2011.
+Kasparov, Garry. How Life Imitates Chess. New York: Random House, 2007.
+Restak, Richard, M.D. Mozart’s Brain and the Fighter Pilot . New York: Three
+Rivers Press, 2001.
+Steenbarger, Brett N. The Daily Trading Coach: 101 Lessons for Becoming Your
+Own Trading Psychologist . Hoboken, NJ: John Wiley & Sons, 2009.
+This book consists of practical self-help techniques to meet common
+trading challenges.
+Steenbarger, Brett N. Enhancing Trader Performance: Proven Strategies from the
+Cutting Edge of Trading Psychology . Hoboken, NJ: John Wiley & Sons,
+2006.
+This book explains the learning curves of traders and how developing
+traders can cultivate expertise.
+Steenbarger, Brett N. The Psychology of Trading: Tools and Techniques for
+Minding the Markets . New York: John Wiley & Sons, 2002.
+This book explains the patterns of thought, behavior, and emotion
+that impact traders and trading decisions.
+341
+
+3GBLAST 05/16/2013 11:46:57 Page 342
+Taleb, Nicholas Nassim. The Black Swan . New York, Random House,
+2007.
+Taleb, Nicholas Nassim. Fooled by Randomness . New York, Random House,
+2004.
+Waitzkin, Josh. The Art of Learning .N e wY o r k :S i m o n&S c h u s t e r ,
+2007.
+342
+SUGGESTED READINGS
+
+3GBABOUT 05/13/2013 20:14:25 Page 343
+ABOUT THE AUTHORS
+& James F. Dalton
+Jim Dalton has been involved in the stock and futures markets for more than
+40 years. He has been a member of the Chicago Board of Trade and member
+of the Chicago Board Options Exchange where he was a Senior Executive
+Vice President of the CBOE during its formative years.
+At Paine Webber —which merged into UBS Financial Services —Jim
+managed an institutional trading d esk, then served as Manager, Hedge
+Fund Research, and ﬁnally became Director of Research for Managed
+Accounts. His experience is fully realized in two books, Mind Over
+Markets: Power Trading with Ma rket Generated Information (1993), which
+has recently been translated into French, and M a r k e t si nP r oﬁle: Pro ﬁting
+from the Auction Process (2007), and his latest work, the Field of Vision DVDs
+and Workbook .
+Currently a full-time trader, Jim advises two hedge funds and several
+trading ﬁrms. Jim is a discretionary trader and long-time proponent of
+employing the Market Pro ﬁle to facilitate trading.
+The ways in which the behavior of markets and traders affect each other
+serves as a common thread through Jim ’s writing, trading, and mentoring.
+He believes that ultimately self-understanding is as important as market
+understanding; only when the two are equally well comprehended can the
+whole trader emerge and compete with greater odds of success. Jim lives in
+Scottsdale, Arizona.
+343
+
+3GBABOUT 05/13/2013 20:14:25 Page 344
+& Eric T. Jones
+Eric Jones is a Senior Managing Director and Head of Advisory Solution and
+Product Development at TIAA-CREF, responsible for TIAA-CREF ’s indi-
+vidual investment strategy and portfolio management teams, managed
+account services, ﬁnancial planning, retirement plan advice, and new
+product development.
+Eric’s past experience includes more than 25 years of developing new
+investment products and programs designed to help individual investors
+more successfully achieve their ﬁnancial goals and dreams. He has served in a
+variety of senior roles at national ﬁnancial services ﬁrms spanning the wealth
+management spectrum, including serving as President and CEO of a broker
+dealer, a trust company, and a life insurance company.
+Eric is the co-author of two other books on the ﬁnancial markets,
+investments, and trading: Hedging Foreign Exchange (Wiley) and Markets in
+Proﬁle (Wiley).
+& Robert B. Dalton
+Rob Dalton is the progenitor of Karass Creative, a Seattle agency that bonds
+brands to tribes by telling stories that matter. For two decades, he has
+woven compelling campaigns across myriad media —from Addy-winning
+websites to short ﬁlms and poetry—for a long list of artistic, nonpro ﬁt, and
+corporate clients ranging from Starbucks to TEDx. He lives in the woods on
+an island with his wife and two boys.
+344
+ABOUT THE AUTHORS

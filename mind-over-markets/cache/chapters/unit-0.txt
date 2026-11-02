@@ -1,0 +1,553 @@
+3GFPREF 05/16/2013 12:36:28 Page 16
+
+3GFFIRS 05/14/2013 10:10:58 Page 1
+MIND OVER
+MARKETS
+
+3GFFIRS 05/14/2013 10:10:58 Page 2
+Founded in 1807, John Wiley & Sons is the oldest independent publishing
+company in the United States. With of ﬁces in North America, Europe, Australia,
+and Asia, Wiley is globally committed to developing and marketing print and
+electronic products and services for our customers ’ professional and personal
+knowledge and understanding.
+The Wiley Trading series features books by traders who have survived the
+market’s ever changing temperament and have prospered —some by reinventing
+systems, others by getting back to basics. Whether a novice trader, professional,
+or somewhere in-between, these books will provide the advice and strategies
+needed to prosper today and well into the future.
+For a list of available titles, visit our website at www.WileyFinance.com.
+
+3GFFIRS 05/14/2013 10:10:58 Page 3
+MIND OVER
+MARKETS
+UPDATED EDITION
+Power Trading with Market
+Generated Information
+James F. Dalton
+Eric T. Jones
+Robert B. Dalton
+
+3GFFIRS 05/14/2013 10:10:58 Page 4
+Cover image: # iStockphoto.com/ULTRA_GENERIC
+Cover design: Wiley
+Copyright # 2013 by James F. Dalton, Eric T. Jones, and Robert B. Dalton. All rights reserved.
+Published by John Wiley & Sons, Inc., Hoboken, New Jersey.
+The ﬁrst edition was published in 1993 by Traders Press, Inc.
+Published simultaneously in Canada.
+No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any
+form or by any means, electronic, mechanical, photocopying, recording, scanning, or otherwise,
+except as permitted under Section 107 or 108 of the 1976 United States Copyright Act, without
+either the prior written permission of the Publisher, or authorization through payment of the
+appropriate per-copy fee to the Copyright Clearance Center, Inc., 222 Rosewood Drive, Danvers,
+MA 01923, (978) 750 –8400, fax (978) 646–8600, or on the Web at www.copyright.com. Requests
+to the Publisher for permission should be addressed to the Permissions Department, John Wiley &
+Sons, Inc., 111 River Street, Hoboken, NJ 07030, (201) 748– 6011, fax (201) 748 –6008, or online
+at www.wiley.com/go/permissions.
+Limit of Liability/Disclaimer of Warranty: While the publisher and author have used their best
+efforts in preparing this book, they make no representations or warranties with respect to the
+accuracy or completeness of the contents of this book and speci ﬁcally disclaim any implied warranties
+of merchantability or ﬁtness for a particular purpose. No warranty may be created or extended by
+sales representatives or written sales materials. The advice and strategies contained herein may not
+be suitable for your situation. You should consult with a professional where appropriate. Neither the
+publisher nor author shall be liable for any loss of pro ﬁt or any other commercial damages, including
+but not limited to special, incidental, consequential, or other damages.
+For general information on our other products and services or for technical support, please contact
+our Customer Care Department within the United States at (800) 762 –2974, outside the United
+States at (317) 572–3993, or fax (317) 572–4002.
+Wiley publishes in a variety of print and electronic formats and by print-on-demand. Some material
+included with standard print versions of this book may not be included in e-books or in print-on-
+demand. If this book refers to media such as a CD or DVD that is not included in the version you
+purchased, you may download this material at http://booksupport.wiley.com. For more
+information about Wiley products, visit www.wiley.com.
+Library of Congress Cataloging-in-Publication Data
+Dalton, James F.
+Mind over markets: power trading with market generated information/James F. Dalton,
+Eric T. Jones & Robert B. Dalton. – 2nd Edition.
+pages cm. – (Wiley trading series)
+Includes index.
+ISBN 978-1-118–53173-0 (cloth) – ISBN 978-1-118–65978-6 (ePDF) –
+ISBN 978-1-118–65972-4 (Mobi) – ISBN 978-1-118–65976-2 (ePub)
+1. Futures. I. Jones, Eric T. (Eric Thomas) II. Dalton, Robert B. III. Title.
+HG6024.A3D35 2013
+332.6405–dc22
+2013004403
+Printed in the United States of America.
+1 0987654321
+
+3GFTOC 05/16/2013 13:39:52 Page 5
+CONTENTS
+Preface xiii
+Acknowledgments xvii
+CHAPTER 1 Introduction 1
+CHAPTER 2 Novice 7
+Laying the Foundation 9
+The Auction 9
+Organizing the Day 10
+Challenging the Rules 15
+The Role of the Marketplace 16
+Going with the Crowd 17
+Introduction to Day Timeframe Structure 19
+Normal Day 19
+Dynamics 19
+Structural Characteristics 21
+Normal Variation of a Normal Day 21
+Dynamics 21
+Structural Characteristics 23
+Trend Day 23
+Dynamics 23
+Structural Characteristics 23
+Double-Distribution Trend Day 25
+Dynamics 25
+Structural Characteristics 25
+v
+
+3GFTOC 05/16/2013 13:39:52 Page 6
+Nontrend Day 27
+Dynamics 27
+Structural Characteristics 27
+Neutral Day 27
+Dynamics 27
+Structural Characteristics 28
+Day Type Summary 31
+CHAPTER 3 Advanced Beginner 33
+Building the Framework 34
+The Big Picture: Market Structure, Trading Logic,
+and Time 34
+A Synthesis: Structure, Time, and Logic 35
+Ease of Learning 36
+Amount of Information 36
+Recognition Speed 37
+Trade Location 37
+Conﬁdence Level 37
+Summary 38
+Evaluating Other Timeframe Control 38
+Other Timeframe Control on the Extremes 40
+Tails (or Extremes) 40
+Range Extension 40
+Other Timeframe Control in the Body
+of the Proﬁle 40
+TPO 41
+Initiative versus Responsive Activity 45
+Trending versus Bracketed Markets 49
+Key Elements—A Brief Discussion 51
+Trending Markets 54
+Bracketed Markets 54
+The Two Big Questions 56
+CHAPTER 4 Competent 59
+Doing the Trade 59
+Section I 60
+Day Timeframe Trading 60
+Day Timeframe Directional Conviction 61
+Opening Call 61
+The Open 62
+viCONTENTS
+
+3GFTOC 05/16/2013 13:39:52 Page 7
+The Open as a Gauge of Market Conviction 63
+Open-Drive 63
+Open-Test-Drive 65
+Open-Rejection-Reverse 68
+Open-Auction 69
+Open-Auction in Range 70
+Open-Auction out of Range 71
+Summary 73
+Opening’s Relationship to Previous
+Day—Estimating Daily Range Potential 74
+Open within Value—Acceptance 75
+Rejection (Breakout) 79
+Open outside of Value but within
+Range—Acceptance 80
+Rejection (Breakout) 83
+Open outside of Range —Acceptance 84
+Rejection 85
+Summary 85
+April 13,1989 86
+Crude Oil 87
+S&P 500 87
+Gold 90
+Japanese Yen 92
+Soybeans 92
+Treasury Bonds 92
+Summary 95
+Day Timeframe Auction Rotations 96
+Two-Timeframe Markets 97
+One-Timeframe Markets 97
+Using Auction Rotations to Evaluate Other
+Timeframe Control 97
+Structure 99
+Half-Hour Auctions 100
+Extremes 100
+Range Extension 101
+Time 101
+Identifying Timeframe Transition 102
+December Swiss Franc, October 12, 1987 103
+Y to E: One-Timeframe Buying 104
+E: Time 104
+viiCONTENTS
+
+3GFTOC 05/16/2013 13:39:52 Page 8
+Y to F: Auction Test 104
+G: Transition Conﬁrmation 104
+E to H: One-Timeframe Selling 105
+H: Auction Test 105
+I: Transition Conﬁrmation 105
+H-J: One-Timeframe Buying 105
+Summary 105
+Auction Failures 105
+Excess 110
+Signs of Excess 111
+The Rotation Factor 112
+Monitoring the POC or Fairest Price 115
+9:30 a.m. Figure 4.30 116
+10:00 a.m. Figure 4.31 118
+10:30 a.m. Figure 4.32 119
+Noon Figure 4.33 119
+2:00 p.m. Figure 4.34 119
+The Close 120
+Day Timeframe Visualization and Pattern
+Recognition 122
+Short-Covering Rallies 123
+Long-Liquidation Breaks 127
+Summary of Short Covering and Long
+Liquidation 128
+Ledges 129
+Summary 130
+High- and Low-Volume Areas 131
+High-Volume Areas 131
+Identifying High-Volume Levels 132
+High-Volume Examples 134
+Low-Volume Areas 138
+Low-Volume Examples 140
+Summary 144
+Summary—Day Timeframe Trading 145
+Section II 145
+Long-Term Trading 145
+Long-Term Directional Conviction 146
+Attempted Direction: Which Way Is the Market
+Trying to Go? 146
+Auction Rotations 147
+viii
+CONTENTS
+
+3GFTOC 05/16/2013 13:39:53 Page 9
+Range Extension 147
+Long-Term Excess 150
+Island Days 152
+Long-Term Tails 152
+Gaps 155
+Summary 155
+Buying/Selling Composite Days 155
+Summary 157
+Directional Performance: Is the Market Doing
+a Good Job in its Attempts to Get There? 157
+Volume 158
+Evaluating Changes in Volume 158
+Volume as a Measure of Directional
+Performance 158
+Value-Area Placement 159
+Evaluating Directional Performance through
+Combined Volume and Value-Area Placement 160
+Value-Area Width 169
+Summary: Long-Term Activity Record 171
+Long-Term Auction Rotations 183
+Brackets 183
+Trade Location in a Bracketed Market 188
+Rule 1: Monitor Market Direction and
+Location within the Current Bracket 189
+Rule 2: Markets Generally Test the Bracket
+Extreme More Than Once 190
+Rule 3: Markets Fluctuate within Bracketed
+Regions 190
+Rule 4: Monitor Activity Near the Bracket
+Extremes for Acceptance/Rejection 192
+Transition: Bracket to Trend 192
+Trends 193
+Trade Location in a Trending Market 193
+Monitoring Trends for Continuation 196
+Transition: Trend to Bracket 197
+Detailed Analysis of a Developing Market 201
+Bracket Reference Points 201
+Region A (Figure 4.87) 203
+Region B (Figure 4.88) 205
+ixCONTENTS
+
+3GFTOC 05/16/2013 13:39:53 Page 10
+Region C (Figure 4.89) 207
+Region D (Figure 4.90) 208
+Long-Term Auction Failures 210
+Long-Term Short Covering and Long Liquidation 214
+Applications 224
+Corrective Action 225
+The Function of Corrective Action 226
+Summary 228
+Long-Term Proﬁles 228
+Using Long-Term Proﬁles 229
+The Long-Term Proﬁle in Action 229
+Region A (Figures 4.98 and 4.99) 231
+Region B (Figures 4.100 and 4.101) 235
+Summary 238
+Special Situations 238
+3 to I Days 239
+Neutral-Extreme Days 241
+The Value-Area Rule 244
+Summary 246
+Spikes 247
+Acceptance versus Rejection 247
+Openings within the Spike 247
+Openings outside the Spike 249
+Bullish Openings 249
+Bearish Openings 252
+Spike Reference Points 252
+Balance-Area Breakouts 252
+Gaps 260
+Day Timeframe Signiﬁcance of Gaps 260
+Summary 265
+Markets to Stay Out Of 265
+Nontrend Days 266
+Nonconviction Days 266
+Long-Term Nontrend Markets 267
+News-Inﬂuenced Markets 269
+Summary 269
+News 269
+Summary 274
+Beyond the Competent Trader 275
+xCONTENTS
+
+3GFTOC 05/16/2013 13:39:53 Page 11
+CHAPTER 5 Pro ﬁcient 277
+Self-Understanding: Becoming a Successful Trader 279
+Self-Observation 281
+The Whole-Brained Trader 282
+The Left Hemisphere 283
+The Right Hemisphere 283
+Combining the Two Hemispheres 283
+Strategy 284
+A Business Strategy 285
+Capital 285
+Location 286
+Timing 286
+Information 287
+Know Your Competition 287
+Know Yourself 288
+Consistent, Daily Execution 288
+Inventory 288
+Risk 289
+Goals 290
+Record Keeping and Performance 290
+Dedication 290
+Applications 291
+Summary 292
+CHAPTER 6 The Expert Trader 295
+CHAPTER 7 Experience 297
+Set Aside Your Expectations 297
+Mind over Markets in Proﬁ le 298
+Market-Understanding and Self-Understanding 300
+Perfect Practice Makes Perfect 300
+Blinded by Price 300
+Be Prepared 301
+Perspective 302
+Overnight Inventory 305
+Gaps Can Be Gold 307
+Gaining an Edge 308
+The Fairest Price Revealed 309
+Thinking Statistically 311
+xiCONTENTS
+
+3GFTOC 05/16/2013 13:39:54 Page 12
+The Trader’s Dilemma 311
+The Most Important Omission from the First
+Printing in 1990 312
+Emotional Markets 313
+A Landscape View of the Market 314
+Personal Evolution 315
+Hierarchy of Information 316
+Timeframe Control—Who Is Dominating the
+Current Session? 317
+Markets Are Visual 318
+Destination Trades 319
+The Opening 319
+Trends 320
+Daily Perspective 322
+Cognitive Dissonance 322
+Imagination 325
+False Certainty 326
+Anomalies 326
+Market Logic 328
+We Are All Day Traders 329
+APPENDIX 1 Value-Area Calculation 331
+Volume Value-Area Calculation 331
+TPO Value-Area Calculation 332
+APPENDIX II TPO versus Volume Pro ﬁles 335
+Single Price Level Distortions 336
+End of Day Total Volume versus Ongoing
+Volume throughout the Day 337
+Anomalies 337
+Too Focused on Volume 339
+Conclusion 339
+Suggested Readings 341
+About the Authors 343
+Index 345
+xii
+CONTENTS
+
+3GFPREF 05/16/2013 12:36:28 Page 13
+PREFACE
+W
+hen Mind Over Markets was ﬁrst published in 1990, the Market
+Proﬁle was relatively new. I was fascinated by the utility because it
+provided a new way to structure information, a new way to look at the
+market through a time-sensitive, evolving database that records the market’s
+continuous two-way auction process.
+I had long been skeptical about analysis that treated all prices as equal.
+After years studying market behavior —with membership on the Chicago
+Board of Trade and as a founding member of the Chicago Board Options
+Exchange—I came to the conclusion that fundamental analysis is generally
+too long term, often appearing out of touch with the market. Auction
+market theory, on the other hand, seemed to offer the most objective means
+of allocating the constant ﬂow of bids and offers.
+I embraced the idea that auctions are mechanisms for price discovery .
+Mind Over Markets is a practical handbook for developing an understanding
+of market behavior that will help you trade with the odds in your favor. And
+in the 20 years since it was ﬁrst published (and translated into Chinese and
+French), my co-authors and I have continued to delve deeper into the
+application of auction theory to trading and investment decisions.
+In the ﬁrst printing, we talked about “buying and selling tails ” in Proﬁle
+structure. We’ll get into the mechanics of this concept later in the book, but
+we mention them here, in this new introduction, because they represent an
+example of how our understanding has evolved since the original publica-
+tion, thanks to the best teacher of all: experience. We still believe in the
+xiii
+
+3GFPREF 05/16/2013 12:36:28 Page 14
+structural signi ﬁcance of tails, but we have developed a more nuanced
+appreciation for what causes tails, or more tellingly, what causes the lack of a
+tail (an indication that the market has gotten too long or too short).
+This understanding —like all understanding —evolved over time. It is the
+context surrounding the indicator that signals a deeper layer of meaning.
+Factors like volum e and tempo provide clues about which timeframe is
+leading market movement. And as you ’ ll discover, discern ing timeframe
+in ﬂuence is one of the mos t important insights you can develop as an
+agile-brained trader.
+& Does the Pro ﬁle Still Work, after
+All These Years?
+I’m often asked if the Pro ﬁle works. Or, more commonly , if it still works.
+The better questi on is this: Is the Market Pro ﬁ le a valid scienti ﬁ c way to
+organize data?
+The answer to that question is a de ﬁ nite yes. The Pro ﬁle is constructed
+using a constant —time —on the horizontal axis, and a variable — price—on
+the vertical axis to form a dist ribution. Scientists have employed this method
+to study and observe data for generations. Personally, I would much rather
+study organized data than unorganized data; the Pro ﬁ le is simply a valuable
+tool for organizing objective information.
+After a lifetime spent observing markets, I choose to give more emphasis
+to the Market Pro ﬁ le—with its evolving, multidi mensional structure —
+because I believe it provides a more accurate representation of the auction
+process, as it unfolds . It smooths out aberrations, such as high volum e at the
+opening bell, as well as stati stical references like the overnight high and low
+that can mislead you in the heat of the moment.
+To be clear, I ’ m a trader, not a Pro ﬁle trader. However, the Proﬁ le has
+been invaluable to my analysis, and it has enabled my personal evolution
+through decades of reading and interpr eting data in its ever-changing
+visualizations. Over time, my knowledge has deepened through prac-
+tice—and not just practice, but correct practice. Choose any sport and
+you’ll recognize the importance of practicing a correct stroke/shot/swing;
+practice wrong and you ’ll cement bad habits that can take years to unlearn.
+One of the most astute Amazon.com revi ews for this bo ok was not
+intended as a compliment —the reviewer said Mind over Markets is “too
+complicated.” Those two words capture the reason why most traders fail, as
+xiv
+PREFACE
+
+3GFPREF 05/16/2013 12:36:28 Page 15
+well as the reason why the book in your hands is still relevant, challenging,
+and insightful after two decades: It was written for serious traders, and it
+doesn’t purport to be a total solution.
+Ultimately, you must make your own decisions as you carefully choose
+which tools you use, and which indicators you follow as you trade. Rest
+assured that no matter what you decide, there is never a single, simple
+answer. I suggest you compare volume proﬁ les and Market Proﬁ les side by
+side, writing down your observations as you see how they mirror and/or
+contradict each other. Constantly ask yourself, What does the ambiguity tell
+you? Can you identify change before your competitors (mostly laggards) transform
+opportunity into the familiar patterns of consensus?
+& On the Long Road to Expert
+In reading this book, you will begin to make progress on your path to
+becoming a successful trader. Over time, you will transform insights into
+instincts in the kiln of experience. And those instincts will help you rise
+above the distracting maelstrom of con ﬂicting information with a broader,
+more holistic market perspective. You will begin to understand the big
+picture, while also participating in the daily minutia —the hallmark of a
+professional trader.
+Developing this level of market understanding is not an easy process.
+Most people ﬁnd it impossible to even begin to parse such an overwhelming
+amount of ambiguous, con ﬂicting information, let alone transcend it. But
+armed with awareness, you have the ability to separate yourself from your
+competitors, most of whom are lost in the shallows of price and opinion.
+You have the opportunity to forge your own path toward expert.
+Good luck on your journey!
+xvPREFACE
+
+3GFPREF 05/16/2013 12:36:28 Page 16
+
+3GFLAST 05/14/2013 12:7:32 Page 17
+ACKNOWLEDGMENTS
+O
+ur thanks to the individuals and organizations named below extends
+far beyond the scope of the writing of this book. Mind Over Markets is
+born out of years of teaching, research, and trading. In one way or another,
+the following individuals and companies have made a signiﬁcant contribution
+to this effort:
+Second edition acknowledgment is to Julia Stuart, my partner at J. Dalton
+Trading, who has worked with me over the past several years as a student, a
+fellow trader, writer, and editor.
+J. Peter Steidlmayer , who pioneered the theories upon which much of our
+work is based. When I met Pete in 1985, one of the ﬁrst questions I asked
+was “If your theories are so good, why share them with anyone else? ” Pete’s
+response was not what one would expect from a successful commodity
+trader. He said, “The market has been good to me. Like Marshall Field ’s
+contribution to the city of Chicago was the Field Museum, my contribution
+to the ﬁnancial world is a better way to trade. ”
+Peter Steidlmayer has always encouraged his students to take the
+information he has provided and make it their own. In less than ﬁve years,
+we have witnessed the birth of new types of quotation software, databases,
+and all forms of expanded market research. Such is the natural process that
+follows any signi ﬁcant new discovery. Given the magnitude of the contri-
+bution that Peter Steidlmayer has made to the ﬁnancial markets, this
+information expansion will likely continue for a long time.
+xvii
+
+3GFLAST 05/14/2013 12:7:32 Page 18
+Norman Hovda, who, as a broker in the Soybean Meal pit at the Chicago
+Board of Trade, observed Pete Steidlmayer as he came into the pit to trade.
+It was Norman who ﬁrst introduced me to Pete, and that meeting has since
+changed the way we look at markets. One of the equations to which you will
+be introduced in this book is: Market Understanding þ (Self-Understanding /C2
+Strategy) ¼ Results. Norman ’s specialty is Self-Understanding. Although he
+remains a member of both the Chicago Board of Trade and the Chicago
+Board Options Exchange, his primary focus is consulting businesses, schools,
+and families on tools for Self-Help. Norman resides in Wilmette, Illinois.
+Donald Jones, president of CISCO, a Chicago-based research and database
+ﬁrm, has helped us in countless ways over the years. CISCO was the ﬁrst
+database to begin providing the Market Proﬁ le and Liquidity Data Bank to
+the public. In addition to providing the data for many of the illustrations
+presented in these pages, Don has also taken the time on numerous occasions
+to share his ideas and analytical research.
+Elaine Dalton , for her unwavering support both as a partner in business
+and partner at home.
+Barton J. Hanson , whose literary efforts and market research as Senior
+Editor of the Proﬁle Report are indirectly woven into portions of this book.
+Cletus Dobbs, for his vivid explanation of how the auction process works in
+the real world —at a livestock sale. Cletus is a rancher in Texas.
+Commodity Quote Graphics (CQG), for their quality, ongoing technical
+support over the years. CQG is also responsible for the majority of the
+charts and data presented in this book.
+CBOT Market Pro ﬁle1, Market Proﬁ le is a registered trademark of the
+Chicago Board of Trade (CBOT), which holds exclusive copyright to the
+Market Pro ﬁle graphics. Nothing herein should be considered as a trading
+recommendation of the Chicago Board of Trade. The views expressed in this
+publication are exclusively those of Dalton Capital Management, Inc.
+James F. Dalton
+Eric T. Jones
+Robert B. Dalton
+xviii
+ACKNOWLEDGMENTS
