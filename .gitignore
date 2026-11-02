@@ -4,6 +4,7 @@ quant/**
 !*/
 !quant/**/index.md
 !quant/**/README.md
+!quant/**/*.md
 
 # Windows folder metadata
 desktop.ini
